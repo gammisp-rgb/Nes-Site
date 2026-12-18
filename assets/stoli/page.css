@@ -1,0 +1,160 @@
+:root{--body-copy:#444;--title:clamp(31px,3.8vw,45px);--body-size:clamp(16px,1.35vw,18px);--space:clamp(40px,6vw,96px);--gap:clamp(16px,2.1vw,30px);--out:cubic-bezier(.23,1,.32,1);--change:250ms;--tap:120ms}
+.cover{background:linear-gradient(90deg,rgba(255,255,255,.82),rgba(255,255,255,.53) 33%,transparent 65%),url(stolichnaya-razmytaya.jpg) center/cover}
+.stage{display:flex;align-items:center;justify-content:space-between;height:clamp(530px,calc(92svh - var(--header)),920px)}
+.signature{width:37%;text-align:center}
+.signature h1{margin:0 0 var(--gap)}
+.signature a,.arrows,.switches,.drinks h3{display:flex;align-items:center;justify-content:center;gap:16px}
+.signature a{display:inline-flex;font-weight:bold;font-size:var(--body-size);min-height:44px;color:var(--brand-purple)}
+.signature svg{transform:rotate(90deg)}
+.lineup{display:flex;width:56%;height:100%;justify-content:space-between;align-items:flex-end;padding-bottom:0}
+.lineup a{height:min(78%,51vw);width:23%;margin-bottom:min(5vw,7svh);position:relative;display:flex;align-items:end;justify-content:center}
+.lineup img{width:100%;height:100%;object-fit:contain;object-position:bottom;position:relative;filter:drop-shadow(5px 8px 6px #172a2c30);transition:transform var(--change) var(--out)}
+.lineup a:before,.still:before{content:"";position:absolute;bottom:-1%;width:115%;height:4%;background:radial-gradient(ellipse,#172a2c80,transparent 70%)}
+html:not(.age-pending) .lineup a{animation:appear 700ms var(--out) backwards}
+.lineup a:nth-child(2){animation-delay:600ms!important}.lineup a:nth-child(3){animation-delay:1200ms!important}.lineup a:nth-child(4){animation-delay:1800ms!important}
+@keyframes appear{from{opacity:0;transform:translateY(22%)}}
+.chapter{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:var(--space);max-width:1080px;padding-block:var(--space);font:400 var(--body-size)/1.65 Montserrat,Arial,sans-serif;color:var(--body-copy)}
+.chapter h2{margin:0 0 var(--gap);font:400 var(--title)/1.2 Lora,Georgia,serif;color:var(--brand-purple);text-wrap:balance}
+.chapter p{margin:0 0 1em;text-wrap:pretty}.chapter p:last-child{margin:0}
+.still,.chapter>img{justify-self:center;height:clamp(345px,35vw,460px)}
+.still{position:relative;display:flex;justify-content:center}.still img{height:100%;position:relative}
+#range{background:var(--paper);overflow:hidden;padding:var(--gap) 0;touch-action:pan-y pinch-zoom}
+#range button{background:none;border:0;color:var(--ink);min-height:48px;padding:0 8px;transition:transform var(--tap) var(--out)}
+.switches{gap:var(--gap)}.switches button[aria-pressed=true]{color:var(--brand-purple)!important;box-shadow:inset 0 -2px;font-weight:bold}
+.slides{display:grid;max-width:1080px}
+.slides article{grid-area:1/1;transition:transform var(--change) var(--out),opacity var(--change) var(--out);padding-block:var(--gap)}
+.slides article[inert]{opacity:0;transform:translateX(85%)}
+.slides article.leaving{transform:translateX(-28%)}
+.volume{font-weight:bold;color:var(--brand-purple)}
+.arrows{font-variant-numeric:tabular-nums}.arrows button:first-child svg{transform:rotate(180deg)}.arrows svg{display:block}
+.lower{width:min(calc(100% - var(--gutter)*2),1200px)}
+.drinks h3{justify-content:space-between}.drinks svg{flex:none}
+.language a{color:var(--soft)}
+@media(hover:hover) and (pointer:fine){.lineup a:hover img{transform:translateY(-2%)}.signature a:hover,.drinks a:hover h3,#range button:hover{color:var(--accent)}.drinks a:hover img{transform:scale(1.025)}}
+#range button:active{transform:scale(.97)}
+@media(max-width:760px){
+.stage{flex-direction:column;justify-content:space-evenly;height:clamp(560px,calc(100svh - var(--header)),820px)}
+.cover{background-image:linear-gradient(white,transparent 55%),url(stolichnaya-razmytaya.jpg)}
+.signature{width:min(66%,310px)}.signature h1{margin:0}
+.lineup{width:min(100%,480px);height:min(54%,85vw)}.lineup a{height:100%;margin:0}
+.chapter{grid-template-columns:1fr;gap:var(--gap)}
+.still,.chapter>img{height:clamp(215px,33svh,310px)}
+.switches{display:grid;grid-template-columns:1fr 1fr;gap:0 8px}
+.chapter h2{font-size:min(7vw,var(--title))}
+.slides article{align-content:start}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}html:not(.age-pending) .lineup a{animation:none}.slides article{transition-property:opacity}.slides article[inert],.lineup a:hover img,.drinks a:hover img,.about-news .news-link:hover img,#range button:active{transform:none}}
+@media(min-width:761px){#history{grid-template-columns:1fr 38%}.still{order:1}}
+.drinks h3{margin-top:16px}
+.about-news time{color:var(--soft)}
+.slides article[inert]:not(.leaving){transition:none}
+@media(max-width:760px){.still{order:1}.chapter h2{font-size:var(--title)}}
+@media(hover:none),(prefers-reduced-motion:reduce){.about-news .news-link:hover img{transform:none}}
+:root{--stage-time:1400ms;--slide-time:680ms;--lead:clamp(18px,1.55vw,23px);--mini:clamp(60px,10svh,96px)}
+.cover{overflow:hidden;background-image:linear-gradient(90deg,rgba(255,255,255,.94),rgba(255,255,255,.83) 35%,transparent 66%),url(stolichnaya-razmytaya.jpg)}
+.signature{font:400 var(--lead)/1.45 Montserrat,Arial,sans-serif;color:var(--ink);padding-block:var(--gap)}
+.signature h1{width:min(78%,48svh);margin:0 auto}
+.signature p{margin:var(--gap) auto;text-wrap:balance}
+.signature strong{display:block;font:700 var(--body-size)/1.4 Manrope,sans-serif;color:var(--brand-purple);text-wrap:balance}
+html:not(.age-pending) .lineup a{animation-duration:var(--stage-time);animation-timing-function:cubic-bezier(.32,.72,0,1)}
+#history{max-width:1260px;font-size:var(--lead);grid-template-columns:1fr 30%;min-height:90svh}
+#history strong{display:block;font:700 1.13em/1.45 Manrope,sans-serif;color:var(--brand-purple);margin-top:var(--gap);text-wrap:balance}
+.still{height:clamp(465px,47vw,660px)}
+#range{overflow:visible;padding:0;position:relative}
+.pin{position:sticky;top:var(--header);height:calc(100dvh - var(--header));display:grid;grid-template-rows:auto 1fr auto;padding-block:clamp(4px,1.5svh,20px);overflow:hidden}
+.slides{display:block;position:relative;min-height:0;max-width:1260px;clip-path:inset(0 -100vw)}
+.slides article{position:absolute;width:100%;max-width:none;min-height:100%;grid-template-columns:26% 1fr;gap:var(--gap);align-content:center;padding-block:16px;transition:opacity 360ms ease,transform var(--slide-time) var(--out)}
+.slides article[inert]{transform:translateX(85%)}
+.slides article.leaving{transform:translateX(-28%);transition-duration:260ms}
+.slides article>img{height:min(55svh,550px);object-fit:contain}
+.slides article p{line-height:1.5;margin:0}
+.slides article h2{margin-bottom:16px}
+.sizes{display:flex;gap:clamp(8px,2vw,32px);align-items:end;list-style:none;padding:0;margin:var(--gap) 0 0;color:var(--brand-purple);font:700 15px/1.4 Manrope,sans-serif}
+.sizes img{height:calc(var(--mini)*var(--ratio));margin:0 auto 6px}
+.slides small{display:block;margin-top:8px;font-size:14px}
+@media(max-width:760px){
+.cover{background-image:linear-gradient(white,rgba(255,255,255,.86) 42%,transparent 76%),url(stolichnaya-razmytaya.jpg)}
+.stage{min-height:calc(100svh - var(--header));height:auto;padding-bottom:var(--gap)}
+.signature{width:100%;font-size:16px}.signature h1{width:min(52%,210px)}.signature strong{font-size:15px}
+.lineup{height:min(45svh,85vw);flex-shrink:0}
+#history{grid-template-columns:1fr}.still{height:340px}
+.slides article{grid-template-columns:1fr;align-content:center}
+.slides article>img{height:min(24svh,205px)}
+.slides article h2{font-size:clamp(24px,6.6vw,31px)}
+.sizes{justify-content:space-evenly;max-width:360px;font-size:14px;--mini:65px}
+.switches button{font-size:14px}
+}
+@media(max-height:570px){.pin{padding:0}.switches{display:flex;gap:0;flex-wrap:wrap}#range button{font-size:13px;min-height:36px;padding:0 5px}.stage{height:auto;min-height:530px}.lineup{height:400px}}
+@media(prefers-reduced-motion:reduce){.slides article,.slides article[inert]{transform:none;transition-property:opacity;transition-duration:150ms}}
+
+@media(min-width:761px) and (max-height:790px){
+.stage{height:auto;min-height:max(530px,calc(100svh - var(--header)))}
+.lineup{height:max(530px,calc(100svh - var(--header)))}
+.signature{font-size:var(--body-size)}
+.signature h1{width:min(72%,42svh)}
+}
+@media(max-width:760px){.cover{background-image:linear-gradient(white,rgba(255,255,255,.82) 45%,transparent 75%),url(stolichnaya-razmytaya.jpg)}}
+
+:root{--porcelain:#fcfdfd;--sample:clamp(115px,17svh,164px)}
+#range.light{background:var(--porcelain)}
+#range{transition:background-color var(--change) ease}
+.featured{display:flex;justify-content:center;align-items:center;height:min(56svh,570px);mix-blend-mode:multiply}
+.pack{position:relative;display:block;overflow:hidden;height:100%;flex:none}
+.pack img{position:absolute;max-width:none;height:auto;margin:0}
+.featured .pack{animation:swap 180ms var(--out)}
+@keyframes swap{from{opacity:.35}}
+.sizes{gap:clamp(6px,1vw,18px);mix-blend-mode:multiply}
+#range .sizes button{display:flex;align-items:center;flex-direction:column;justify-content:end;gap:8px;padding:0 6px 6px;min-width:clamp(54px,5vw,86px);border-bottom:2px solid transparent;color:var(--soft);white-space:nowrap}
+#range .sizes button[aria-pressed=true]{border-color:var(--brand-purple);color:var(--brand-purple)}
+.sizes .pack{height:calc(var(--sample)*var(--ratio))}
+@media(hover:hover) and (pointer:fine){#range .sizes button:hover{border-color:var(--accent);color:var(--accent)}}
+@media(max-width:760px){
+ .slides article{grid-template-areas:"name" "photo" "sizes" "copy";grid-template-columns:minmax(0,1fr)}
+ .details{display:contents}
+ .featured{grid-area:photo;height:clamp(162px,26svh,260px)}
+ .details h2{grid-area:name;text-align:center;margin:0!important}
+ .details p{grid-area:copy}
+ .picker{grid-area:sizes}
+ .sizes{margin:0 auto;--sample:clamp(95px,14svh,136px);gap:4px;justify-content:center;font-size:clamp(12px,3.55vw,15px)}
+ #range .sizes button{padding:0 1px 5px;min-width:clamp(44px,14vw,68px)}
+ .picker small{text-align:center}
+}
+@media(max-height:600px){.sizes{--sample:90px}.featured{height:150px}}
+@media(prefers-reduced-motion:reduce){.featured .pack{animation:none}}
+#range{--surface:var(--paper);background:var(--surface);transition:none}
+#range.light{--surface:var(--porcelain)}
+.featured,.sizes{mix-blend-mode:normal}
+.pack{background-color:var(--surface)}
+.pack img{mix-blend-mode:multiply}
+#range .sizes button[aria-pressed=false]{border-bottom-color:transparent}
+@media(hover:hover) and (pointer:fine){#range .sizes button[aria-pressed=false]:hover{color:var(--accent)}}
+.showcase{text-align:center;min-width:0}
+.showcase figure{margin:0}
+.showcase .featured{align-items:flex-end;height:min(56svh,570px,55vw)}
+.featured .pack{height:calc(100% * var(--ratio,.81))}
+.showcase figcaption{font:700 16px/1.35 Manrope,sans-serif;color:var(--brand-purple);margin-top:12px;min-height:44px;text-wrap:balance}
+#range .label-open{border:1px solid #6b7471;border-radius:99px;color:var(--ink);padding:6px 15px;font:400 clamp(13px,1.15vw,15px)/1.2 Manrope,sans-serif;min-height:44px}
+@media(hover:hover) and (pointer:fine){#range .label-open:hover{background:var(--brand-purple);color:white}}
+html:has(.back-label[open]){overflow:hidden}
+.back-label{padding:0;border:none;color:var(--ink);background:white;max-width:94vw;max-height:94dvh;overscroll-behavior:contain}
+.back-label::backdrop{background:rgb(13 0 33 / .68)}
+.back-label header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 8px 8px 16px;background:var(--paper)}
+.back-label h2{margin:0;font:700 16px/1.35 Manrope,sans-serif}
+.back-label button{border:0;background:transparent;color:var(--brand-purple);width:44px;height:44px;font:32px/1 Manrope,sans-serif}
+.back-label button:focus-visible{outline-offset:-3px}
+.back-label img{max-height:calc(92dvh - 64px);max-width:94vw;object-fit:contain;margin:auto}
+.blank{width:min(72dvh,90vw,540px);aspect-ratio:1;background:white}
+@media(max-width:760px){
+ .showcase{grid-area:photo}
+ .showcase .featured{height:min(30svh,270px)}
+ .showcase figcaption{font-size:14px;min-height:22px;margin:6px 0}
+ .slides article{row-gap:12px}
+}
+@media(max-height:630px){.showcase .featured{height:23svh}.showcase figcaption{margin:3px 0}}
+html:has(.back-label[open]) body{overflow:clip visible}
+
+.picker{display:flex;flex-wrap:wrap;gap:12px var(--gap);align-items:center;margin-top:var(--gap)}
+.picker .sizes{margin:0}
+.picker small{flex-basis:100%;margin:0}
+@media(max-width:760px){.picker{justify-content:center;margin:0}}
+@media(min-width:761px) and (max-width:900px){.picker{column-gap:12px}.picker .sizes{gap:4px}#range .sizes button{padding-inline:2px}}

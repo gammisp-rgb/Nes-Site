@@ -24,8 +24,8 @@
     <div class="age-stage">
       <div class="ribbons">
         <div class="ribbon top">
-          <img src="assets/age/glass.svg" class="age-glass" alt="">
-          <img src="assets/age/kultura-logo.jpg" class="age-logo" alt="${english ? 'Cultura' : 'Культура'}" width="400" height="73">
+          <img src="assets/age/glass.svg" class="age-glass" alt="" decoding="sync">
+          <img src="assets/fast/kultura-logo.webp" class="age-logo" alt="" role="img" aria-label="${english ? 'Cultura' : 'Культура'}" decoding="sync" width="400" height="73">
         </div>
         <div class="ribbon bottom">
           <h2 id="age-question" autofocus tabindex="-1">${copy.question}</h2>

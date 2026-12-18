@@ -1,0 +1,8 @@
+/* Included after the age dialog so its first paint never waits for the hero. */
+:root {
+  --logo-image: url(fast/cultura.webp);
+  --wave-image: url(fast/wave.webp);
+  --wave-mask: linear-gradient(transparent, transparent);
+}
+.bottle img { aspect-ratio: attr(width type(<number>)) / attr(height type(<number>)) }
+main img.pending { visibility: hidden }

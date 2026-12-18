@@ -157,8 +157,6 @@
   #age-gate .actions { gap: 18px }
 }
 @media (prefers-reduced-motion: no-preference) {
-  #age-gate .ribbon { animation: age-arrive .76s cubic-bezier(.2,.8,.25,1) backwards }
-  #age-gate .top { --start: -75vw }
-  #age-gate .bottom { --start: 75vw; animation-delay: .08s }
-  @keyframes age-arrive { from { transform: translateX(var(--start)) } }
+  #age-gate .bottom { animation: age-arrive .76s cubic-bezier(.2,.8,.25,1) backwards }
+  @keyframes age-arrive { from { transform: translateX(75vw) } }
 }
