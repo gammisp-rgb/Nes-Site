@@ -1,0 +1,70 @@
+.about-page {
+  width: min(calc(100% - 48px), 863px);
+  margin: 0 auto;
+  padding: 24px 0 64px;
+  color: #444;
+  font: 400 18px/1.625 Montserrat, Arial, sans-serif;
+}
+.about-page h1, .about-page h3 {
+  font-family: Lora, Georgia, serif;
+  font-weight: 400;
+  color: #3d024c;
+}
+.about-page h1 { font-size: 45px; line-height: 1.25; margin: 0 0 24px; }
+.about-page h2 {
+  color: #0d0021;
+  font: 400 33px/1.27 Montserrat, Arial, sans-serif;
+  margin: 0 0 18px;
+}
+.about-page h3 { font-size: 28px; line-height: 1.29; margin: 0 0 14px; }
+.about-hero-engraving { margin: 0 0 54px; }
+.about-hero-engraving img { width: 100%; }
+.about-section { margin: 0 0 55px; }
+.about-section > h2:first-child { margin-bottom: 48px; }
+.about-section.about-production > h2 { margin-bottom: 18px; }
+.about-prose h3:not(:first-child) { margin-top: 54px; }
+.about-rule { border: 0; border-top: 2px double #444; margin: 0 0 44px; }
+.about-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 40%);
+  column-gap: 18%;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.about-prose p { margin: 0 0 30px; }
+.about-prose blockquote {
+  margin: 30px 40px 54px;
+  color: #3d024c;
+  font: italic 400 28px/34px Lora, Georgia, serif;
+}
+.about-prose blockquote p { margin: 0; }
+.about-certificate { margin: 20px 0 0; }
+.about-certificate img { width: 100%; }
+.about-button {
+  display: inline-block;
+  padding: 9px 18px;
+  border-radius: 3px;
+  line-height: 1.15;
+  color: #3d024c;
+  background: #ddd;
+}
+.about-page a:hover { text-decoration: underline; }
+.about-policy { margin-top: 86px; color: #3d024c; }
+.about-contacts { margin-bottom: 12px; }
+.about-contacts > h2:first-child { margin-bottom: 18px; }
+.about-contacts .about-rule { margin-bottom: 20px; }
+.about-news-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 20px; }
+.about-news-grid img { width: 100%; aspect-ratio: 3/2; object-fit: cover; }
+.about-news-grid time { display: block; color: #545454; font-size: 12px; margin-top: 6px; }
+.about-news-grid h3 { font-size: 16px; line-height: 1.5; margin: 6px 0 0; }
+@media (max-width: 760px) {
+  .about-page { width: calc(100% - 40px); font-size: 16px; }
+  .about-page h1 { font-size: 36px; }
+  .about-page h2 { font-size: 26px; }
+  .about-page h3 { font-size: 22px; }
+  .about-hero-engraving { margin-bottom: 36px; }
+  .about-columns { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 0; }
+  .about-prose blockquote { margin-inline: 16px; font-size: 23px; line-height: 1.35; }
+  .about-news-grid { grid-template-columns: 1fr; gap: 26px; }
+  .about-news-grid h3 { font-size: 16px; }
+}
