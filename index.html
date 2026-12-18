@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ru">
+<html class="age-pending" lang="ru">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
   <title>Культура — Русские напитки</title>
@@ -238,8 +238,16 @@ body:not(.cinema) .brand-stage .card-info{padding:clamp(18px,4vw,30px);box-sizin
 html[lang=en] .company .history-english-date{display:block;margin:11px 0 0;font-size:clamp(15px,1.35vw,21px)}
 @media(max-width:760px){html[lang=en] .company .history-english-date{text-align:center}}
 </style>
+  <style>
+    html.age-pending { overflow: hidden; background: #244377 }
+    .age-pending body > :not(dialog, noscript) { opacity: 0 !important; pointer-events: none !important }
+    .age-pending noscript { display: block; padding: 2rem }
+  </style>
+  <link rel="stylesheet" href="assets/age/gate.css">
+  <script defer src="assets/age/gate.js"></script>
 </head>
 <body>
+<noscript>Для подтверждения возраста включите JavaScript.</noscript>
 <a class="skip" href="#main" data-ru="К содержанию" data-en="Skip to content">К содержанию</a>
 <header class="header">
   <div class="shell header-layout">

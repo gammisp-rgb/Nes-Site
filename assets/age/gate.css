@@ -1,0 +1,164 @@
+#age-gate {
+  --ink: #1d273b;
+  --paper: #fcfaf2;
+  --blue: #244377;
+  --gold: #a27437;
+  --span: clamp(510px, 47vw, 780px);
+  --height: clamp(155px, 13.2vw, 209px);
+  --gap: clamp(34px, 4vw, 65px);
+}
+
+#age-gate [hidden] { display: none !important }
+#age-gate::backdrop { background: #244377 }
+#age-gate[open] {
+  visibility: visible;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  isolation: isolate;
+  color: var(--ink);
+  padding: 0;
+  background: radial-gradient(ellipse at 48% 45%, #33538e, var(--blue) 77%, #203c70);
+}
+#age-gate::before, #age-gate .ribbon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(paper.svg);
+  mix-blend-mode: soft-light;
+  opacity: .24;
+  pointer-events: none;
+}
+#age-gate .age-stage {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: 42px 0;
+  overflow: clip;
+}
+#age-gate .ribbons {
+  width: var(--span);
+  display: grid;
+  gap: var(--gap);
+  transform: rotate(-6deg);
+}
+#age-gate .ribbon {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  width: calc(100% + 65vw);
+  min-height: var(--height);
+  background: var(--paper);
+  padding-block: 18px;
+}
+#age-gate .ribbon::before {
+  mix-blend-mode: multiply;
+  opacity: .042;
+  background-size: 410px 215px;
+}
+#age-gate .top {
+  margin-left: -65vw;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: calc(var(--height) * .52);
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--height) * .31) 50%, 100% 100%, 0 100%);
+}
+#age-gate .age-logo {
+  width: calc(var(--span) * .57);
+  height: auto;
+  mix-blend-mode: multiply;
+}
+#age-gate .age-glass {
+  width: calc(var(--span) * .17);
+  height: calc(var(--height) * .63);
+  border-right: 1px dashed #bda782;
+  padding-right: calc(var(--span) * .038);
+  margin-right: calc(var(--span) * .032);
+}
+#age-gate .bottom {
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: calc(var(--span) * .09);
+  gap: 8px;
+  box-shadow: 0 3px 6px #0e23441a;
+}
+#age-gate h2 {
+  margin: 0;
+  font: normal clamp(23px, 2vw, 33px)/1.25 Georgia, "Times New Roman", serif;
+  letter-spacing: .025em;
+  text-transform: uppercase;
+}
+#age-gate [tabindex="-1"]:focus { outline: none }
+#age-gate .actions { display: flex; gap: clamp(26px, 3vw, 52px) }
+#age-gate button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: 400 clamp(18px, 1.45vw, 24px)/1.3 Arial, sans-serif;
+  color: inherit;
+  cursor: pointer;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: .64em;
+  transition: color .18s;
+}
+#age-gate .actions button { position: relative; min-width: 75px }
+#age-gate .actions button::before {
+  content: "";
+  width: 1.18em;
+  height: 1.18em;
+  border: 1.5px solid #838991;
+  border-radius: 5px;
+  background: #fffefa;
+  transition: background .18s, border-color .18s;
+}
+#age-gate .actions button::after {
+  content: "";
+  position: absolute;
+  left: .48em;
+  top: 50%;
+  width: .27em;
+  height: .58em;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-62%) rotate(45deg);
+  opacity: 0;
+}
+#age-gate button:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px }
+@media (hover: hover) {
+  #age-gate button:hover { color: var(--gold) }
+  #age-gate .actions button:hover::before { background: var(--blue); border-color: var(--blue) }
+  #age-gate .actions button:hover::after { opacity: 1 }
+}
+#age-gate .back { text-decoration: underline; text-underline-offset: .29em; font-size: 16px }
+
+@media (max-width: 650px) {
+  #age-gate {
+    --span: 86vw;
+    --gap: 30px;
+    --height: clamp(118px, 33vw, 155px);
+  }
+  #age-gate .top { padding-right: 12vw }
+  #age-gate .age-logo { width: 53vw }
+  #age-gate .age-glass { width: 16vw; padding-right: 3vw; margin-right: 2vw }
+  #age-gate .bottom { padding-left: 7vw; gap: 5px }
+  #age-gate h2 { font-size: clamp(18px, 5.2vw, 25px); max-width: 82vw }
+  #age-gate .actions { gap: 18px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #age-gate .ribbon { animation: age-arrive .76s cubic-bezier(.2,.8,.25,1) backwards }
+  #age-gate .top { --start: -75vw }
+  #age-gate .bottom { --start: 75vw; animation-delay: .08s }
+  @keyframes age-arrive { from { transform: translateX(var(--start)) } }
+}

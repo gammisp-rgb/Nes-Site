@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html class="age-pending" lang="en">
 <head>
   <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
   <title>Contacts — Cultura</title>
@@ -24,8 +24,16 @@
   <link rel="stylesheet" href="assets/about.css">
   <link rel="alternate" hreflang="ru" href="contacts.html">
   <link rel="alternate" hreflang="en" href="contacts-en.html">
+  <style>
+    html.age-pending { overflow: hidden; background: #244377 }
+    .age-pending body > :not(dialog, noscript) { opacity: 0 !important; pointer-events: none !important }
+    .age-pending noscript { display: block; padding: 2rem }
+  </style>
+  <link rel="stylesheet" href="assets/age/gate.css">
+  <script defer src="assets/age/gate.js"></script>
 </head>
 <body>
+<noscript>Enable JavaScript to confirm your age.</noscript>
 <a class="skip" href="#main">Skip to content</a>
 <header class="header">
   <div class="shell header-layout">
