@@ -40,14 +40,6 @@
 .about-prose blockquote p { margin: 0; }
 .about-certificate { margin: 20px 0 0; }
 .about-certificate img { width: 100%; }
-.about-button {
-  display: inline-block;
-  padding: 9px 18px;
-  border-radius: 3px;
-  line-height: 1.15;
-  color: #3d024c;
-  background: #ddd;
-}
 .about-page a:hover { text-decoration: underline; }
 .about-policy { margin-top: 86px; color: #3d024c; }
 .about-contacts { margin-bottom: 12px; }
@@ -131,4 +123,34 @@
 }
 @media (max-width: 535px) {
   .about-news .news-lead .news-link { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
+
+.about-page .text-link {
+  display: inline-flex;
+  gap: 38px;
+  align-items: center;
+  border-bottom: 1px solid currentColor;
+  padding: 0 0 8px;
+  margin-top: 12px;
+  color: var(--ink);
+  font: 400 15px/1.6 Manrope, Arial, sans-serif;
+}
+.about-page .text-link:hover { color: var(--accent); text-decoration: none; }
+.contacts-page { padding-bottom: clamp(56px, 8vw, 100px); }
+.contact-offices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(26px, 6vw, 90px);
+  margin: clamp(30px, 5vw, 60px) 0;
+}
+.contact-office h2 { font-size: clamp(23px, 2.5vw, 31px); }
+.contact-office .about-rule { margin-bottom: 24px; }
+.contact-office address { font-style: normal; }
+.contact-office dl { margin: 0; }
+.contact-office dt { margin-top: 20px; font-weight: 700; }
+.contact-office dd { margin: 0; }
+.contact-office .text-link { margin-top: 4px; }
+.contact-return { margin-top: 20px; }
+@media (max-width: 760px) {
+  .contact-offices { grid-template-columns: minmax(0, 1fr); margin: 30px 0; }
 }
