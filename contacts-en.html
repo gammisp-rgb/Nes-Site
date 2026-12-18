@@ -29,6 +29,7 @@
     .age-pending body > :not(dialog, noscript) { opacity: 0 !important; pointer-events: none !important }
     .age-pending noscript { display: block; padding: 2rem }
   </style>
+  <link rel="stylesheet" href="assets/menu.css">
   <link rel="stylesheet" href="assets/age/gate.css">
   <script defer src="assets/age/gate.js"></script>
 </head>
@@ -39,7 +40,7 @@
   <div class="shell header-layout">
     <a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="primary" aria-label="Menu">☰</button>
-    <nav id="primary" aria-label="Main navigation"><a aria-current="page" href="about-en.html">About</a><a href="index.html?lang=en#brands">Brands</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru" title="Recipes in Russian">Recipes</a><a href="index.html?lang=en#news">News</a></nav>
+    <nav id="primary" aria-label="Main navigation"><a href="about-en.html">About</a><a href="brands-en.html">Brands</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru" title="Recipes in Russian">Recipes</a><a href="index.html?lang=en#news">News</a><a href="contacts-en.html" aria-current="page">Contacts</a></nav>
     <nav class="language" aria-label="Language"><a href="contacts.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-hidden="true"> / </span><a href="contacts-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></nav>
   </div>
 </header>
@@ -68,7 +69,7 @@
   </div>
   <div class="contact-return"><a class="text-link" href="about-en.html"><span>About company</span> <span aria-hidden="true">←</span></a></div>
 </main>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Footer navigation"><a aria-current="page" href="about-en.html">About</a><a href="index.html?lang=en#brands">Brands</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru" title="Recipes in Russian">Recipes</a><a href="index.html?lang=en#news">News</a></nav></div><div class="footer-bottom"><span>© Cultura</span><span>18+ · Excessive alcohol consumption is harmful to your health.</span></div></div></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Footer navigation"><a href="about-en.html">About</a><a href="brands-en.html">Brands</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru" title="Recipes in Russian">Recipes</a><a href="index.html?lang=en#news">News</a><a href="contacts-en.html" aria-current="page">Contacts</a></nav></div><div class="footer-bottom"><span>© Cultura</span><span>18+ · Excessive alcohol consumption is harmful to your health.</span></div></div></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');
