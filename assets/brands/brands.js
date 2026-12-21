@@ -38,7 +38,10 @@
 
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
   function play(tile) {
-    tile.getAnimations({subtree:true}).forEach(a=>a.cancel());
+    // Restart the brand effects without interrupting the preview's CSS transitions.
+    for (const animation of tile.getAnimations({subtree:true})) {
+      if (animation.constructor === Animation) animation.cancel();
+    }
     const mark = tile.querySelector('.brand-mark');
     const art = tile.querySelector('.brand-art');
     if (reduced.matches) {

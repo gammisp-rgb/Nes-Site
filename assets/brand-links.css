@@ -4,13 +4,17 @@
 .bottle .brand-route{position:absolute;inset:0;z-index:5;display:block}
 .bottle.middle img{view-transition-name:stoli}
 .bottle{transition:scale 250ms cubic-bezier(.23,1,.32,1);transform-origin:bottom}
-.brand-preview{position:absolute;right:12%;height:78%;width:21%;object-fit:contain;opacity:0;transform:translateY(12%);pointer-events:none}
+.collection-brands a{text-decoration:underline;text-underline-offset:.18em}
+.collection-brands a:focus-visible{outline-color:currentColor;outline-offset:3px}
+.brand-preview{position:absolute;z-index:1;right:8%;height:78%;width:26%;object-fit:contain;opacity:0;transform:translateY(12%);pointer-events:none;mix-blend-mode:multiply}
 .brand-tile:has(.brand-preview) .brand-mark{transition:translate 300ms cubic-bezier(.23,1,.32,1),scale 300ms cubic-bezier(.23,1,.32,1)}
 .brand-tile:target{outline:2px solid var(--brand-purple);outline-offset:-3px}
-.brand-preview{transition:opacity 200ms ease,transform 450ms cubic-bezier(.23,1,.32,1)}
+.brand-preview{transition:opacity 360ms ease,transform 500ms cubic-bezier(.23,1,.32,1)}
+.brand-tile:has(.brand-preview):is(:focus-visible,:target) .brand-mark{translate:-24% 0;scale:.78}
+.brand-tile:is(:focus-visible,:target) .brand-preview{opacity:1;transform:none}
 @media(hover:hover) and (pointer:fine){
- .brand-tile:has(.brand-preview):is(:hover,:focus-visible,:target) .brand-mark{translate:-24% 0;scale:.78}
- .brand-tile:is(:hover,:focus-visible,:target) .brand-preview{opacity:1;transform:none}
+ .brand-tile:has(.brand-preview):hover .brand-mark{translate:-24% 0;scale:.78}
+ .brand-tile:hover .brand-preview{opacity:1;transform:none}
  #stolichnaya:is(:hover,:focus-visible) .brand-preview{view-transition-name:stoli}
 }
 @media(hover:hover) and (pointer:fine) and (prefers-reduced-motion:no-preference){

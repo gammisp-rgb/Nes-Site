@@ -15,6 +15,7 @@ html:not(.age-pending) .lineup a{animation:appear 700ms var(--out) backwards}
 @keyframes appear{from{opacity:0;transform:translateY(22%)}}
 .chapter{display:grid;grid-template-columns:38% 1fr;align-items:center;gap:var(--space);max-width:1080px;padding-block:var(--space);font:400 var(--body-size)/1.65 Montserrat,Arial,sans-serif;color:var(--body-copy)}
 .chapter h2{margin:0 0 var(--gap);font:400 var(--title)/1.2 Lora,Georgia,serif;color:var(--brand-purple);text-wrap:balance}
+.slides .details h2{font-weight:700}
 .chapter p{margin:0 0 1em;text-wrap:pretty}.chapter p:last-child{margin:0}
 .still,.chapter>img{justify-self:center;height:clamp(345px,35vw,460px)}
 .still{position:relative;display:flex;justify-content:center}.still img{height:100%;position:relative}

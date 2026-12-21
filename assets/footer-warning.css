@@ -1,0 +1,23 @@
+.footer-warning {
+  margin: clamp(18px, 2.5vw, 36px) 0 0;
+  padding-inline: var(--gutter);
+}
+
+.footer-warning img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.footer-warning[lang="en"] {
+  color: #381437;
+  font: 700 clamp(16px, 3.8vw, 72px)/1.12 Manrope, Arial, sans-serif;
+  text-align: center;
+  text-transform: uppercase;
+  text-wrap: balance;
+}
+
+html[lang="ru"] .footer-warning[lang="en"],
+html[lang="en"] .footer-warning[lang="ru"] {
+  display: none;
+}
