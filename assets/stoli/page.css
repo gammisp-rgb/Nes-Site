@@ -69,7 +69,7 @@ html:not(.age-pending) .lineup a{animation-duration:var(--stage-time);animation-
 .slides article.leaving{transform:translateX(-28%);transition-duration:260ms}
 .slides article>img{height:min(55svh,550px);object-fit:contain}
 .slides article p{line-height:1.5;margin:0}
-.product-copy p + p{margin-block-start:.75em}
+.slides .product-copy p + p{margin-block-start:.75em}
 .slides article h2{margin-bottom:16px}
 .sizes{display:flex;gap:clamp(8px,2vw,32px);align-items:end;list-style:none;padding:0;margin:var(--gap) 0 0;color:var(--brand-purple);font:700 15px/1.4 Manrope,sans-serif}
 .sizes img{height:calc(var(--mini)*var(--ratio));margin:0 auto 6px}
