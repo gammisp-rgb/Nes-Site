@@ -1,4 +1,4 @@
-.header #primary a, .footer nav a, .company-menu summary {
+.header #primary a, .footer nav a, .company-menu summary, .menu-news {
   font-size: clamp(17px, 1.4vw, 21px);
   white-space: nowrap;
 }
@@ -37,7 +37,7 @@
 }
 @media (max-width: 760px) {
   .header #primary { max-height: calc(100dvh - var(--header)); overflow-y: auto; }
-  .header #primary a, .header summary { font-size: 19px; }
+  .header #primary a, .header summary, .header .menu-news { font-size: 19px; }
   .header .company-menu > div { position: static; box-shadow: none; padding: 8px 0 0 16px; }
   .header #primary .company-menu a { font-size: 17px; }
 }

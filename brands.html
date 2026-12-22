@@ -258,7 +258,7 @@
     .age-pending noscript { display: block; padding: 2rem }
   </style>
   <style data-inline="assets/menu.css">
-.header #primary a, .footer nav a, .company-menu summary {
+.header #primary a, .footer nav a, .company-menu summary, .menu-news {
   font-size: clamp(17px, 1.4vw, 21px);
   white-space: nowrap;
 }
@@ -297,7 +297,7 @@
 }
 @media (max-width: 760px) {
   .header #primary { max-height: calc(100dvh - var(--header)); overflow-y: auto; }
-  .header #primary a, .header summary { font-size: 19px; }
+  .header #primary a, .header summary, .header .menu-news { font-size: 19px; }
   .header .company-menu > div { position: static; box-shadow: none; padding: 8px 0 0 16px; }
   .header #primary .company-menu a { font-size: 17px; }
 }
@@ -565,7 +565,7 @@
   <div class="shell header-layout">
     <a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="primary">☰</button>
-    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html" aria-current="page">Бренды</a></nav>
+    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html" aria-current="page">Бренды</a><span class="menu-news">Новости</span></nav>
     <nav class="language" aria-label="Язык"><a href="brands.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a><span aria-hidden="true"> / </span><a href="brands-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English">EN</a></nav>
   </div>
 </header>
@@ -617,7 +617,7 @@
     </button>
   </div>
 </main>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html" aria-current="page">Бренды</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html" aria-current="page">Бренды</a><span class="menu-news">Новости</span></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');
