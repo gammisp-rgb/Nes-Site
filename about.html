@@ -236,11 +236,48 @@
     .age-pending noscript { display: block; padding: 2rem }
   </style>
   <style data-inline="assets/menu.css">
+.header #primary a, .footer nav a, .company-menu summary {
+  font-size: clamp(17px, 1.4vw, 21px);
+  white-space: nowrap;
+}
+.company-menu { position: relative; }
+.company-menu summary { list-style: none; cursor: pointer; }
+.company-menu summary::-webkit-details-marker { display:none; }
+.company-menu summary::after {
+  content: "";
+  display: inline-block;
+  margin: 0 0 .2em .6em;
+  width: .38em;
+  height: .38em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.company-menu[open] summary::after { transform: rotate(225deg); vertical-align: middle; }
+.company-menu summary:hover, .company-menu[open] summary { color: var(--accent); }
+.company-menu > div {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 12px);
+  left: -20px;
+  padding: 10px 20px;
+  background: white;
+  box-shadow: 0 8px 26px #172a2c20;
+}
+.footer .company-menu > div { top: auto; bottom: calc(100% + 12px); }
+.company-menu a { display: block; padding-block: 8px; }
+.company-menu a:hover { color: var(--accent); }
+.header #primary .company-menu a::after { display:none; }
 @media (min-width: 761px) and (max-width: 900px) {
   .header-layout { gap: 12px; }
   .header .logo { width: 144px; }
   .header #primary, .footer nav { gap: 14px; }
-  .header #primary a, .footer nav a { font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .header #primary { max-height: calc(100dvh - var(--header)); overflow-y: auto; }
+  .header #primary a, .header summary { font-size: 19px; }
+  .header .company-menu > div { position: static; box-shadow: none; padding: 8px 0 0 16px; }
+  .header #primary .company-menu a { font-size: 17px; }
 }
 </style>
   <style data-inline="assets/age/gate.css">
@@ -408,6 +445,41 @@
 }
 </style>
 <link rel="stylesheet" href="assets/footer-warning.css">
+  <style>
+    @view-transition { navigation: auto }
+    @media(prefers-reduced-motion:reduce){::view-transition-group(*){animation-duration:0s}}
+  </style>
+<link href="assets/documents.css" rel="stylesheet">
+<style data-inline="assets/company-headings.css">
+.about-page :is(h1, h2, h3) {
+  font-family: Montserrat, Arial, sans-serif;
+  color: var(--brand-purple);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+}
+.about-page h1 {
+  font-size: clamp(42px, 5.35vw, 90px);
+  line-height: 1.04;
+  letter-spacing: .012em;
+  margin-bottom: clamp(14px, 1.6vw, 23px);
+}
+.about-page h2 {
+  font-size: clamp(38px, 4.7vw, 74px);
+  line-height: 1.03;
+  letter-spacing: -.015em;
+}
+.about-page .about-section > h2:first-child { margin-bottom: clamp(28px, 4vw, 60px); }
+.about-prose h3 {
+  font-size: clamp(20px, 2.6vw, 42px);
+  line-height: 1.13;
+  font-weight: 500;
+}
+.about-news .news-link:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
+@media (max-width: 760px) {
+  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
+  .about-page h2 { font-size: min(38px, 9.5vw); }
+}
+</style>
 </head>
 <body>
 <script data-inline="assets/age/gate.js">
@@ -490,7 +562,7 @@
   <div class="shell header-layout">
     <a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="primary">☰</button>
-    <nav id="primary" aria-label="Главное меню"><a href="about.html" aria-current="page">О компании</a><a href="brands.html">Бренды</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru">Рецепты</a><a href="index.html#news">Новости</a><a href="contacts.html">Контакты</a></nav>
+    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html" aria-current="page">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a><a href="index.html#news">Новости</a></nav>
     <nav class="language" aria-label="Язык"><a href="about.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a><span aria-hidden="true"> / </span><a href="about-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English">EN</a></nav>
   </div>
 </header>
@@ -502,8 +574,8 @@
   </figure>
   <article>
   <section class="about-section">
-    <h2>КОМПАНИЯ “КУЛЬТУРА”</h2>
-    <div class="about-prose"><h3>НАМ ДОВЕРЯЕТ ГОСУДАРСТВО</h3>
+    <h2>Компания «Культура»</h2>
+    <div class="about-prose"><h3>Нам доверяет государство</h3>
 <hr class="about-rule">
 <div class="about-columns">
   <div>
@@ -516,14 +588,14 @@
   </div>
 </div>
 <blockquote><p>Наш завод – один из немногих, использующих весьма сложную и трудоемкую традиционную технологию производства русской водки</p></blockquote>
-<h3>МЫ НЕ СЛЕДИМ ЗА МОДОЙ, МЫ СОЗДАЕМ ЕЕ</h3>
+<h3>Мы не следим за модой, мы создаем ее</h3>
 <hr class="about-rule">
 <p>Мы создаём уникальные продукты с идеей, замечательным вкусом и самым высоким качеством.</p>
 <p>Для их разработки мы соединили богатый производственный опыт с инновационным мышлением и желанием создавать русские напитки международного уровня, отвечающие не только российским, но и мировым требованиям.</p>
-<h3>МЫ НЕ БОИМСЯ ОТВЕТСТВЕННОСТИ</h3>
+<h3>Мы не боимся ответственности</h3>
 <hr class="about-rule">
 <p>«Культура» работает только с профессионалами, лучшими поставщиками и лучшим сырьем. В центре нашего внимания всегда находятся те, для кого мы работаем. Контроль на всех стадиях производства является для нас Законом.</p>
-<h3>СОТРУДНИКИ «КУЛЬТУРЫ» – ПРИЗВАННЫЕ ЭКСПЕРТЫ НА АЛКОГОЛЬНОМ РЫНКЕ</h3>
+<h3>Сотрудники «Культуры» – призванные эксперты на алкогольном рынке</h3>
 <hr class="about-rule">
 <div class="about-columns">
   <div>
@@ -539,10 +611,10 @@
 <p>Без ложной скромности мы заявляем, что наш продукт совершенен, как может быть совершенно произведение искусства, рожденное рукой Мастера, потому что наш потребитель достоин самого лучшего.</p>
 <blockquote><p>Мы развиваем культуру потребления алкоголя в России и мире, построенную на принципах гастрономического удовольствия, здорового образа жизни и ответственного потребления</p></blockquote></div>
   </section>
-  <section class="about-section about-production">
-      <h2>ПРОИЗВОДСТВО</h2>
+  <section id="production" class="about-section about-production">
+      <h2>Производство</h2>
       <div class="about-prose">
-        <h3>БРЯНСКСПИРТПРОМ</h3>
+        <h3>БрянскСпиртПром</h3>
 <hr class="about-rule">
 <div class="about-columns">
   <div>
@@ -556,7 +628,16 @@
 </div>
 <p>Предприятие сертифицировано по стандарту FSSC 22000 (version 5), полностью соответствует системе менеджмента безопасности пищевых продуктов ISО 22000:2018 и требованиям технической спецификации ISO/TS 22002-1:2009.</p>
 <blockquote><p>Благодаря всему этому, в 2016 году завод получил свидетельство о наименовании места происхождения товара «Русская водка»: за экологическую чистоту, соблюдение классической технологии и соответствие мировым стандартам</p>
-<figure class="about-certificate"><img src="assets/russian-vodka-certificate.jpg" alt="Свидетельство о праве использования наименования «Русская водка»" width="1024" height="712" loading="lazy"></figure></blockquote>
+<figure class="documents">
+  <button type="button" aria-haspopup="dialog" aria-label="Открыть: Свидетельство">
+    <span class="document-sheet" data-page="0"><img src="assets/russian-vodka-certificate.jpg" alt="Свидетельство № 65/19" width="1024" height="712" loading="lazy"></span>
+    Свидетельство
+  </button>
+  <button type="button" aria-haspopup="dialog" aria-label="Открыть: Изменение">
+    <span class="document-sheet" data-page="1"><img src="assets/russian-vodka-certificate.jpg" alt="Изменение № 65/19" width="1024" height="712" loading="lazy"></span>
+    Изменение
+  </button>
+</figure></blockquote>
 <p>При производстве ликеро-водочных продуктов используется спирт, изготовленный АО «Амбер Талвис». Спирты этого производителя соответствуют предъявляемым ООО «БСП» высоким требованиям  к качеству.  Представители  ООО «БСП» также побывали  в АО «Амбер Талвис» и отметили   их высокотехнологичное производство и тщательный контроль по самым строгим критериям на каждом этапе производственного цикла от приемки сырья, до передачи готовой продукции покупателю.</p>
 <blockquote><p>Сегодня «БрянскСпиртПром» поставляет свою продукцию в 17 стран в Америке, Европе, Азии и Африке.</p></blockquote>
         <hr class="about-rule"><p><a class="text-link" href="https://www.bryanskspirtprom.ru/" target="_blank" rel="noopener noreferrer"><span>Сайт завода</span> <span aria-hidden="true">↗</span></a></p>
@@ -564,7 +645,7 @@
       </div>
   </section>
   <section class="about-section about-contacts">
-    <h2>КОНТАКТЫ</h2>
+    <h2>Контакты</h2>
     <hr class="about-rule">
     <a class="text-link" href="contacts.html"><span>Контакты</span> <span aria-hidden="true">→</span></a>
   </section>
@@ -578,7 +659,7 @@
     </div>
   </section>
 </main>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><a href="about.html" aria-current="page">О компании</a><a href="brands.html">Бренды</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru">Рецепты</a><a href="index.html#news">Новости</a><a href="contacts.html">Контакты</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html" aria-current="page">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a><a href="index.html#news">Новости</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');
@@ -587,4 +668,6 @@
   nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 })();
 </script>
+<script src="assets/menu.js"></script>
+<script src="assets/documents.js"></script>
 </body></html>

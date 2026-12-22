@@ -1,0 +1,110 @@
+.documents {
+  display: grid;
+  grid-template-columns: minmax(0, 520fr) minmax(0, 504fr);
+  gap: clamp(14px, 3vw, 36px);
+  margin: 32px 0 0;
+}
+.documents button {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  align-items: flex-start;
+  padding: 0;
+  background: none;
+  border: none;
+  color: #3d024c;
+  text-align: left;
+  font: 500 clamp(13px, 2vw, 17px)/1.4 Montserrat, sans-serif;
+}
+.document-sheet {
+  display: block;
+  background: white;
+  aspect-ratio: 520 / 712;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 0 0 1px #3d024c12, 0 8px 26px #33132518;
+}
+.document-sheet[data-page="1"] { aspect-ratio: 504 / 712; }
+.document-sheet img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: left center;
+  pointer-events: none;
+}
+.document-sheet[data-page="1"] img { object-position: right center; }
+.documents .document-sheet { width: 100%; transition: transform .3s, box-shadow .3s; }
+.documents .document-sheet::after {
+  content: "";
+  position: absolute;
+  right: 10px;
+  bottom: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #3d024c url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='white' fill='none' stroke-width='1.6' stroke-linecap='round'%3E%3Cpath d='M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6'/%3E%3C/svg%3E") center/20px no-repeat;
+}
+.documents button:is(:hover,:focus-visible) .document-sheet {
+  transform: translateY(-4px);
+  box-shadow: 0 0 0 1px #3d024c24, 0 16px 32px #33132526;
+}
+html:has(.doc-view[open]) { overflow: hidden; }
+.doc-view {
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  padding: env(safe-area-inset-top) 0 env(safe-area-inset-bottom);
+  border: none;
+  background: transparent;
+  color: white;
+  font: 400 16px/1.3 Montserrat, sans-serif;
+  user-select: none;
+}
+.doc-view[open] { display: grid; grid-template-rows: auto minmax(0, 1fr) auto; }
+.doc-view::backdrop { background: rgb(20 9 25 / 94%); backdrop-filter: blur(12px); }
+.doc-view header, .doc-view footer { display: flex; align-items: center; gap: 12px; padding: 10px 16px; }
+.doc-view header { justify-content: space-between; }
+.doc-view footer { justify-content: center; }
+.doc-view button {
+  border-radius: 50%;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #ffffff50;
+  background: transparent;
+  color: inherit;
+  display: grid;
+  place-items: center;
+}
+.doc-view button:is(:hover,:focus-visible,[aria-pressed=true]) { background: white; color: #3d024c; }
+.doc-view button:focus-visible { outline-color: white; }
+.doc-view svg { width: 22px; height: 22px; }
+.doc-stage {
+  container-type: size;
+  overflow: hidden;
+  overscroll-behavior: contain;
+  display: flex;
+  padding: 6px 12px;
+}
+.doc-stage .document-sheet {
+  flex: none;
+  margin: auto;
+  width: min(100cqw, 73.0337cqh);
+  cursor: zoom-in;
+}
+.doc-stage [data-page="1"] { width: min(100cqw, 70.7865cqh); }
+.doc-stage.zoomed { overflow: auto; }
+.doc-stage.zoomed .document-sheet { width: max(175cqw, 920px); max-width: 1300px; cursor: grab; }
+.doc-stage.zoomed .document-sheet:active { cursor: grabbing; }
+@media (max-width: 520px) {
+  .about-prose blockquote:has(.documents) { margin-inline: 0; }
+  .documents .document-sheet::after { width: 30px; height: 30px; background-size: 16px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .doc-view[open]::backdrop, .doc-view[open] :is(header,footer) { animation: doc-fade .28s ease both; }
+  @keyframes doc-fade { from { opacity: 0; } }
+}
+@media (prefers-reduced-motion: reduce) {
+  .documents .document-sheet { transition: none; }
+}

@@ -1,11 +1,13 @@
 (()=>{
  const scene=document.querySelector('.hero'),wave=document.querySelector('.wave-world');
- const eng=new URLSearchParams(location.search).get('lang')==='en';
  const names=['Moskovskaya','Stolichnaya','Sibirskaya'];
  scene.querySelectorAll('.bottle').forEach((el,i)=>{
    const link=document.createElement('a');
    link.className='brand-route';link.setAttribute('aria-label',names[i]);
-   link.href=(i===1?'stolichnaya':'brands')+(eng?'-en':'')+'.html'+(i===1?'':'#'+names[i].toLowerCase());
+   const page=i===1?'stolichnaya':'brands';
+   const hash=i===1?'':'#'+names[i].toLowerCase();
+   link.href=page+'.html'+hash;
+   link.dataset.hrefEn=page+'-en.html'+hash;
    el.append(link);
  });
  scene.addEventListener('pointermove',e=>{

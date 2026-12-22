@@ -258,11 +258,48 @@
     .age-pending noscript { display: block; padding: 2rem }
   </style>
   <style data-inline="assets/menu.css">
+.header #primary a, .footer nav a, .company-menu summary {
+  font-size: clamp(17px, 1.4vw, 21px);
+  white-space: nowrap;
+}
+.company-menu { position: relative; }
+.company-menu summary { list-style: none; cursor: pointer; }
+.company-menu summary::-webkit-details-marker { display:none; }
+.company-menu summary::after {
+  content: "";
+  display: inline-block;
+  margin: 0 0 .2em .6em;
+  width: .38em;
+  height: .38em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.company-menu[open] summary::after { transform: rotate(225deg); vertical-align: middle; }
+.company-menu summary:hover, .company-menu[open] summary { color: var(--accent); }
+.company-menu > div {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 12px);
+  left: -20px;
+  padding: 10px 20px;
+  background: white;
+  box-shadow: 0 8px 26px #172a2c20;
+}
+.footer .company-menu > div { top: auto; bottom: calc(100% + 12px); }
+.company-menu a { display: block; padding-block: 8px; }
+.company-menu a:hover { color: var(--accent); }
+.header #primary .company-menu a::after { display:none; }
 @media (min-width: 761px) and (max-width: 900px) {
   .header-layout { gap: 12px; }
   .header .logo { width: 144px; }
   .header #primary, .footer nav { gap: 14px; }
-  .header #primary a, .footer nav a { font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .header #primary { max-height: calc(100dvh - var(--header)); overflow-y: auto; }
+  .header #primary a, .header summary { font-size: 19px; }
+  .header .company-menu > div { position: static; box-shadow: none; padding: 8px 0 0 16px; }
+  .header #primary .company-menu a { font-size: 17px; }
 }
 </style>
   <style data-inline="assets/age/gate.css">
@@ -513,7 +550,7 @@
   <div class="shell header-layout">
     <a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="primary">☰</button>
-    <nav id="primary" aria-label="Главное меню"><a href="about.html">О компании</a><a href="brands.html" aria-current="page">Бренды</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru">Рецепты</a><a href="index.html#news">Новости</a><a href="contacts.html">Контакты</a></nav>
+    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html" aria-current="page">Бренды</a><a href="index.html#news">Новости</a></nav>
     <nav class="language" aria-label="Язык"><a href="brands.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a><span aria-hidden="true"> / </span><a href="brands-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English">EN</a></nav>
   </div>
 </header>
@@ -521,66 +558,51 @@
 <main id="main" class="about-page brands-page">
   <h1>Наши бренды</h1>
   <div class="brand-grid">
-    <a class="brand-tile" id="stolichnaya" href="stolichnaya.html" style="--width:55%">
-      <span class="brand-mark"><img src="assets/brands/1.svg" alt="Stolichnaya"><span class="brand-shine" aria-hidden="true"></span></span>
-    <img class="brand-preview" src="assets/stoli/przrachnaya-butylka-stolichnoj3.png" alt=""></a>
-    <button class="brand-tile" id="moskovskaya" type="button" style="--width:65%">
-      <span class="brand-mark"><img src="assets/brands/2.svg" alt="Moskovskaya"><span class="brand-shine" aria-hidden="true"></span></span>
-    <img class="brand-preview" src="assets/fast/moskovskaya.webp" alt=""></button>
+    <a class="brand-tile" id="stolichnaya" data-effect="moscow" href="stolichnaya.html" style="--width:55%">
+      <span class="brand-mark"><img src="assets/brands/1.svg" alt="Stolichnaya"><span class="brand-shine" aria-hidden="true"></span></span></a>
+    <button class="brand-tile" id="moskovskaya" data-effect="skyline" type="button" style="--width:65%">
+      <span class="brand-mark"><img src="assets/brands/2.svg" alt="Moskovskaya"><span class="brand-shine" aria-hidden="true"></span></span></button>
     <button class="brand-tile" id="sibirskaya" type="button" style="--width:53%" data-effect="snow">
-      <span class="brand-mark"><img src="assets/brands/3.png" alt="Sibirskaya"><span class="brand-shine" aria-hidden="true"></span></span>
-    <img class="brand-preview" src="assets/fast/sibirskaya.webp" alt=""></button>
+      <span class="brand-mark"><img src="assets/brands/3.png" alt="Sibirskaya"><span class="brand-shine" aria-hidden="true"></span></span></button>
     <button class="brand-tile" type="button" style="--width:58%" data-effect="aurora">
       <span class="brand-mark"><img src="assets/brands/4.png" alt="SEVER"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/sever.jpg" alt="" loading="lazy" decoding="async">
     </button>
     <button class="brand-tile" type="button" style="--width:62%" data-effect="grain">
       <span class="brand-mark"><img src="assets/brands/snezhet.png" alt="Снежеть"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/snezhet.jpg" alt="" loading="lazy" decoding="async">
     </button>
     <button class="brand-tile" type="button" style="--width:37%" data-effect="home">
       <span class="brand-mark"><img src="assets/brands/dom.png" alt="Отчий дом"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/otchiy-dom.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:42%">
+    <button class="brand-tile" type="button" style="--width:42%" data-effect="rural">
       <span class="brand-mark"><img src="assets/brands/5.svg" alt="Russkaya"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/russkaya.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:62%">
+    <button class="brand-tile" type="button" style="--width:62%" data-effect="forest">
       <span class="brand-mark"><img src="assets/brands/6.svg" alt="Bear Force"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/bearforce.jpg" alt="" loading="lazy" decoding="async">
     </button>
     <button class="brand-tile" type="button" style="--width:41%" data-effect="water">
       <span class="brand-mark"><img src="assets/brands/7.png" alt="3 капли"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/tri-kapli.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:48%">
+    <button class="brand-tile" type="button" style="--width:48%" data-effect="borsch">
       <span class="brand-mark"><img src="assets/brands/8.png" alt="Борщёвка"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/borshchevka.jpg" alt="" loading="lazy" decoding="async">
     </button>
     <button class="brand-tile" type="button" style="--width:64%" data-effect="mountains">
       <span class="brand-mark"><img src="assets/brands/9.png" alt="Седой Кавказ"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/sedoy-kavkaz.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:57%">
+    <button class="brand-tile" type="button" style="--width:57%" data-effect="bar">
       <span class="brand-mark"><img src="assets/brands/10.jpg" alt="Radix"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/radix.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:45%">
+    <button class="brand-tile" type="button" style="--width:45%" data-effect="oak">
       <span class="brand-mark"><img src="assets/brands/11.png" alt="Старка"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/starka.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:47%">
+    <button class="brand-tile" type="button" style="--width:47%" data-effect="fruit">
       <span class="brand-mark"><img src="assets/brands/12.jpg" alt="Вкус жизни"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/vkus-zhizni.jpg" alt="" loading="lazy" decoding="async">
     </button>
-    <button class="brand-tile" type="button" style="--width:48%">
+    <button class="brand-tile" type="button" style="--width:48%" data-effect="herbs">
       <span class="brand-mark"><img src="assets/brands/13.svg" alt="Живой рецепт"><span class="brand-shine" aria-hidden="true"></span></span>
-      <img class="brand-preview" src="assets/brands/previews/zhivoy-retsept.jpg" alt="" loading="lazy" decoding="async">
     </button>
   </div>
 </main>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><a href="about.html">О компании</a><a href="brands.html" aria-current="page">Бренды</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru">Рецепты</a><a href="index.html#news">Новости</a><a href="contacts.html">Контакты</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html" aria-current="page">Бренды</a><a href="index.html#news">Новости</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');
@@ -589,4 +611,5 @@
   nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 })();
 </script>
+<script src="assets/menu.js"></script>
 </body></html>

@@ -1,6 +1,43 @@
+.header #primary a, .footer nav a, .company-menu summary {
+  font-size: clamp(17px, 1.4vw, 21px);
+  white-space: nowrap;
+}
+.company-menu { position: relative; }
+.company-menu summary { list-style: none; cursor: pointer; }
+.company-menu summary::-webkit-details-marker { display:none; }
+.company-menu summary::after {
+  content: "";
+  display: inline-block;
+  margin: 0 0 .2em .6em;
+  width: .38em;
+  height: .38em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.company-menu[open] summary::after { transform: rotate(225deg); vertical-align: middle; }
+.company-menu summary:hover, .company-menu[open] summary { color: var(--accent); }
+.company-menu > div {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 12px);
+  left: -20px;
+  padding: 10px 20px;
+  background: white;
+  box-shadow: 0 8px 26px #172a2c20;
+}
+.footer .company-menu > div { top: auto; bottom: calc(100% + 12px); }
+.company-menu a { display: block; padding-block: 8px; }
+.company-menu a:hover { color: var(--accent); }
+.header #primary .company-menu a::after { display:none; }
 @media (min-width: 761px) and (max-width: 900px) {
   .header-layout { gap: 12px; }
   .header .logo { width: 144px; }
   .header #primary, .footer nav { gap: 14px; }
-  .header #primary a, .footer nav a { font-size: 13px; }
+}
+@media (max-width: 760px) {
+  .header #primary { max-height: calc(100dvh - var(--header)); overflow-y: auto; }
+  .header #primary a, .header summary { font-size: 19px; }
+  .header .company-menu > div { position: static; box-shadow: none; padding: 8px 0 0 16px; }
+  .header #primary .company-menu a { font-size: 17px; }
 }
