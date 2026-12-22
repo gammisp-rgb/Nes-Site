@@ -146,6 +146,8 @@
 .contact-office h2 { font-size: clamp(23px, 2.5vw, 31px); }
 .contact-office .about-rule { margin-bottom: 24px; }
 .contact-office address { font-style: normal; }
+.contact-office[aria-labelledby="cultura-office"] address { container-type: inline-size; }
+.contact-office .office-address { font-size: min(1em, 4.5cqi); }
 .contact-office dl { margin: 0; }
 .contact-office dt { margin-top: 20px; font-weight: 700; }
 .contact-office dd { margin: 0; }

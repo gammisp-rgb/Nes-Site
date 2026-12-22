@@ -1,0 +1,13 @@
+.about-page h1 {
+  font-family: Montserrat, Arial, sans-serif;
+  color: var(--brand-purple);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  font-size: clamp(42px, 5.35vw, 90px);
+  line-height: 1.04;
+  letter-spacing: .012em;
+  margin-bottom: clamp(14px, 1.6vw, 23px);
+}
+@media (max-width: 760px) {
+  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
+}

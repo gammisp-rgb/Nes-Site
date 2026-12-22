@@ -242,6 +242,7 @@
   @keyframes age-arrive { from { transform: translateX(75vw) } }
 }
 </style>
+<link rel="stylesheet" href="assets/menu.css">
 </head>
 <body>
 <script data-inline="assets/age/gate.js">
@@ -324,7 +325,7 @@
   <div class="shell header-layout">
     <a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="primary">☰</button>
-    <nav id="primary" aria-label="Главное меню"><a href="about.html">О компании</a><a href="brands.html">Бренды</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru" aria-current="location">Рецепты</a><a href="index.html#news">Новости</a></nav>
+    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a></nav>
     <nav class="language" aria-label="Язык"><a href="white-russian.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a></nav>
   </div>
 </header>
@@ -380,7 +381,7 @@
               </div>
             </div>
           </div>
-          <ul><li><strong data-recipe-amount="50" data-recipe-unit="мл">50 мл</strong><span><a href="https://culturarus.com/brends/vodka-stolichnaya/">Водка Столичная</a></span></li><li><strong data-recipe-amount="30" data-recipe-unit="мл">30 мл</strong><span><a href="https://culturarus.com/brends/likery-radix/">Ликер Radix Coffe</a></span></li><li><strong data-recipe-amount="30" data-recipe-unit="мл">30 мл</strong><span>Сливки (11%)</span></li><li class="wr-unmeasured">Лед кубиками</li></ul>
+          <ul><li><strong data-recipe-amount="50" data-recipe-unit="мл">50 мл</strong><span><a href="stolichnaya.html">Водка Столичная</a></span></li><li><strong data-recipe-amount="30" data-recipe-unit="мл">30 мл</strong><span><a href="https://culturarus.com/brends/likery-radix/">Ликер Radix Coffe</a></span></li><li><strong data-recipe-amount="30" data-recipe-unit="мл">30 мл</strong><span>Сливки (11%)</span></li><li class="wr-unmeasured">Лед кубиками</li></ul>
           <p data-part-note hidden></p>
           <p>Подготовка 5 мин. · Приготовление 5 мин.</p>
         </div>
@@ -453,7 +454,7 @@
   </article>
 </main>
 
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><a href="about.html">О компании</a><a href="brands.html">Бренды</a><a href="https://culturarus.com/kultura/reczepty-napitkov/" hreflang="ru">Рецепты</a><a href="index.html#news">Новости</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+ · Чрезмерное употребление алкоголя вредит вашему здоровью.</span></div></div></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+ · Чрезмерное употребление алкоголя вредит вашему здоровью.</span></div></div></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');
@@ -462,4 +463,5 @@
   nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
 })();
 </script>
+<script src="assets/menu.js"></script>
 </body></html>

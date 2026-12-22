@@ -451,17 +451,11 @@
   </style>
 <link href="assets/documents.css" rel="stylesheet">
 <style data-inline="assets/company-headings.css">
-.about-page :is(h1, h2, h3) {
+.about-page :is(h2, h3) {
   font-family: Montserrat, Arial, sans-serif;
   color: var(--brand-purple);
   text-wrap: balance;
   overflow-wrap: anywhere;
-}
-.about-page h1 {
-  font-size: clamp(42px, 5.35vw, 90px);
-  line-height: 1.04;
-  letter-spacing: .012em;
-  margin-bottom: clamp(14px, 1.6vw, 23px);
 }
 .about-page h2 {
   font-size: clamp(38px, 4.7vw, 74px);
@@ -476,8 +470,22 @@
 }
 .about-news .news-link:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width: 760px) {
-  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
   .about-page h2 { font-size: min(38px, 9.5vw); }
+}
+</style>
+<style data-inline="assets/page-title.css">
+.about-page h1 {
+  font-family: Montserrat, Arial, sans-serif;
+  color: var(--brand-purple);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  font-size: clamp(42px, 5.35vw, 90px);
+  line-height: 1.04;
+  letter-spacing: .012em;
+  margin-bottom: clamp(14px, 1.6vw, 23px);
+}
+@media (max-width: 760px) {
+  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
 }
 </style>
 </head>
@@ -562,7 +570,7 @@
   <div class="shell header-layout">
     <a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-label="Меню" aria-expanded="false" aria-controls="primary">☰</button>
-    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html" aria-current="page">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a><a href="index.html#news">Новости</a></nav>
+    <nav id="primary" aria-label="Главное меню"><details class="company-menu"><summary>О компании</summary><div><a href="about.html" aria-current="page">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a></nav>
     <nav class="language" aria-label="Язык"><a href="about.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a><span aria-hidden="true"> / </span><a href="about-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English">EN</a></nav>
   </div>
 </header>
@@ -659,7 +667,7 @@
     </div>
   </section>
 </main>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html" aria-current="page">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a><a href="index.html#news">Новости</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="index.html" aria-label="Культура — главная"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала"><details class="company-menu"><summary>О компании</summary><div><a href="about.html" aria-current="page">Культура</a><a href="about.html#production">Производство</a><a href="contacts.html">Контакты</a></div></details><a href="brands.html">Бренды</a></nav></div><div class="footer-bottom"><span>© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');

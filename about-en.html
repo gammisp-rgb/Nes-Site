@@ -451,17 +451,11 @@
   </style>
 <link href="assets/documents.css" rel="stylesheet">
 <style data-inline="assets/company-headings.css">
-.about-page :is(h1, h2, h3) {
+.about-page :is(h2, h3) {
   font-family: Montserrat, Arial, sans-serif;
   color: var(--brand-purple);
   text-wrap: balance;
   overflow-wrap: anywhere;
-}
-.about-page h1 {
-  font-size: clamp(42px, 5.35vw, 90px);
-  line-height: 1.04;
-  letter-spacing: .012em;
-  margin-bottom: clamp(14px, 1.6vw, 23px);
 }
 .about-page h2 {
   font-size: clamp(38px, 4.7vw, 74px);
@@ -476,8 +470,22 @@
 }
 .about-news .news-link:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width: 760px) {
-  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
   .about-page h2 { font-size: min(38px, 9.5vw); }
+}
+</style>
+<style data-inline="assets/page-title.css">
+.about-page h1 {
+  font-family: Montserrat, Arial, sans-serif;
+  color: var(--brand-purple);
+  text-wrap: balance;
+  overflow-wrap: anywhere;
+  font-size: clamp(42px, 5.35vw, 90px);
+  line-height: 1.04;
+  letter-spacing: .012em;
+  margin-bottom: clamp(14px, 1.6vw, 23px);
+}
+@media (max-width: 760px) {
+  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
 }
 </style>
 </head>
@@ -562,7 +570,7 @@
   <div class="shell header-layout">
     <a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-expanded="false" aria-controls="primary" aria-label="Menu">☰</button>
-    <nav id="primary" aria-label="Main navigation"><details class="company-menu"><summary>About</summary><div><a aria-current="page" href="about-en.html">Cultura</a><a href="about-en.html#production">Production</a><a href="contacts-en.html">Contacts</a></div></details><a href="brands-en.html">Brands</a><a href="index.html?lang=en#news">News</a></nav>
+    <nav id="primary" aria-label="Main navigation"><details class="company-menu"><summary>About</summary><div><a aria-current="page" href="about-en.html">Cultura</a><a href="about-en.html#production">Production</a><a href="contacts-en.html">Contacts</a></div></details><a href="brands-en.html">Brands</a></nav>
     <nav class="language" aria-label="Language"><a href="about.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-hidden="true"> / </span><a href="about-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></nav>
   </div>
 </header>
@@ -658,7 +666,7 @@
     </div>
   </section>
 </main>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Footer navigation"><details class="company-menu"><summary>About</summary><div><a aria-current="page" href="about-en.html">Cultura</a><a href="about-en.html#production">Production</a><a href="contacts-en.html">Contacts</a></div></details><a href="brands-en.html">Brands</a><a href="index.html?lang=en#news">News</a></nav></div><div class="footer-bottom"><span>© Cultura</span><span>18+</span></div></div><p class="footer-warning" lang="en">Excessive alcohol consumption is harmful to your health.</p></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Footer navigation"><details class="company-menu"><summary>About</summary><div><a aria-current="page" href="about-en.html">Cultura</a><a href="about-en.html#production">Production</a><a href="contacts-en.html">Contacts</a></div></details><a href="brands-en.html">Brands</a></nav></div><div class="footer-bottom"><span>© Cultura</span><span>18+</span></div></div><p class="footer-warning" lang="en">Excessive alcohol consumption is harmful to your health.</p></footer>
 <script>
 (() => {
   const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');

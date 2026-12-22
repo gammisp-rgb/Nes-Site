@@ -1,14 +1,8 @@
-.about-page :is(h1, h2, h3) {
+.about-page :is(h2, h3) {
   font-family: Montserrat, Arial, sans-serif;
   color: var(--brand-purple);
   text-wrap: balance;
   overflow-wrap: anywhere;
-}
-.about-page h1 {
-  font-size: clamp(42px, 5.35vw, 90px);
-  line-height: 1.04;
-  letter-spacing: .012em;
-  margin-bottom: clamp(14px, 1.6vw, 23px);
 }
 .about-page h2 {
   font-size: clamp(38px, 4.7vw, 74px);
@@ -23,6 +17,5 @@
 }
 .about-news .news-link:hover h3 { text-decoration: underline; text-underline-offset: .15em; }
 @media (max-width: 760px) {
-  .about-page h1 { font-size: clamp(43px, 9.6vw, 64px); }
   .about-page h2 { font-size: min(38px, 9.5vw); }
 }
