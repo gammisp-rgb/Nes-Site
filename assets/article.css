@@ -1,0 +1,41 @@
+.story{--purple:#3d024c;padding:clamp(28px,4vw,70px) 0 90px;font:400 18px/1.65 Montserrat,Arial,sans-serif;color:#333;overflow-wrap:anywhere}
+.story article,.story .back{display:block;width:min(100%,990px);margin:auto}
+.story .back{font:700 16px Manrope,Arial,sans-serif;color:var(--purple)}
+.byline,.story time,.notice{font:400 15px/1.5 Manrope,Arial,sans-serif;color:#506960}
+.byline{margin:clamp(32px,4vw,60px) 0 14px}
+.story h1,.story h2,.story h3{font-family:Montserrat,Arial,sans-serif;font-weight:400;color:var(--purple);margin:0}
+.story h1{font-size:clamp(27px,3.35vw,52px);line-height:1.16;text-wrap:pretty}
+.story .cover{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;margin:clamp(22px,3vw,46px) auto}
+.story .copy,.story .notice{max-width:760px;margin:0 auto}
+.story .copy p{margin:0 0 1.25em}
+.story .organic-link{color:var(--purple);text-decoration:none}
+.story .organic-link:hover,.story .organic-link:focus-visible{color:#246237}
+.story .copy p:first-child{font-size:1.2em;line-height:1.5;color:var(--purple)}
+.story h2{font-size:clamp(26px,3vw,40px);line-height:1.2;margin-bottom:26px}
+.story .copy h2,.related{border-top:1px solid #d5deda;padding-top:36px;margin-top:54px}
+.story .copy h2{font-size:26px}
+.story .copy h2~p{font-size:.9em;color:#495451}
+.story button{background:none;border:0;padding:0;cursor:pointer}
+.story .photo{display:block;margin:32px auto;cursor:zoom-in;max-width:100%}
+.photo img{display:block;width:auto;max-width:100%;max-height:520px;margin:auto}
+.gallery,.related-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.gallery .photo{margin:0;width:100%}
+.gallery img,.related-grid img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.related-grid{gap:36px}
+.related-grid img{margin-bottom:14px}
+.story h3{font-size:18px;line-height:1.38;margin-top:6px}
+.related-grid a:hover h3,.story .back:hover{text-decoration:underline;text-underline-offset:4px}
+.story dialog{background:transparent;color:white;border:0;padding:0;max-width:96vw;max-height:98dvh;margin:auto}
+.story dialog::backdrop{background:#101112ed}
+.story dialog img{display:block;max-height:76dvh;max-width:94vw;margin:auto}
+.story dialog button{color:white;width:52px;height:48px;font:30px Arial}
+.story dialog .close{display:block;margin-left:auto}
+.story dialog div:not([hidden]){display:flex;align-items:center;justify-content:center;gap:15px}
+html:has(.story dialog[open]){overflow:hidden}
+@media(max-width:760px){
+ .story{font-size:16px}
+ .story .copy p:first-child{font-size:18px}
+ .gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .related-grid{grid-template-columns:1fr}
+ .story h3{font-size:17px}
+}

@@ -4,8 +4,8 @@
  scene.querySelectorAll('.bottle').forEach((el,i)=>{
    const link=document.createElement('a');
    link.className='brand-route';link.setAttribute('aria-label',names[i]);
-   const page=i===1?'stolichnaya':'brands';
-   const hash=i===1?'':'#'+names[i].toLowerCase();
+   const page=i===2?'brands':names[i].toLowerCase();
+   const hash=i===2?'#sibirskaya':'';
    link.href=page+'.html'+hash;
    link.dataset.hrefEn=page+'-en.html'+hash;
    el.append(link);

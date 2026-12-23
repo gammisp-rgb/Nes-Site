@@ -98,6 +98,17 @@ main h2,main h3{color:var(--brand-purple)}
 .news-lead .editorial{margin:0}
 .news-lead h3{font-size:clamp(20px,2.6vw,42px);line-height:1.13}
 .news-lead time{margin-top:0}
+.news-action{display:inline-flex;align-items:center;gap:12px;color:#3d024c;font:700 16px/1.35 Manrope,sans-serif;white-space:nowrap}
+.news-action::after{content:"→";font:400 1.45em/1 Arial;transition:transform .25s}
+.news-action:hover::after,.news-link:hover .news-action::after{transform:translateX(4px)}
+.news-copy p{font-size:clamp(15px,1.15vw,18px);line-height:1.55;margin:14px 0 18px;max-width:52ch;color:#444}
+.news-card h3{color:#3d024c;overflow-wrap:anywhere}
+.news-lead h3{font-size:clamp(24px,2.4vw,40px);line-height:1.17}
+.news-lead .news-link{grid-template-columns:1.05fr 1fr;padding-bottom:clamp(20px,2.6vw,42px)}
+.news-link:focus-visible{outline:2px solid #3d024c;outline-offset:-2px}
+@media(max-width:900px){.news-lead .news-link{grid-template-columns:1fr}.news-grid{row-gap:24px}}
+@media(max-width:650px){.news .section-header{align-items:flex-start;flex-direction:column;gap:12px}.news-action{font-size:15px}.news .news-link time{font-size:12px}.news .news-card:not(.news-lead) h3{font-size:15px}}
+@media(prefers-reduced-motion:reduce){.news .news-link:hover img,.news-action::after{transform:none;transition:none}}
 @media(max-width:760px){
   .hero h1{font-size:clamp(43px,9.6vw,64px)}
   .news-grid{grid-template-columns:minmax(0,1fr)}
@@ -354,6 +365,7 @@ main h2,main h3{color:var(--brand-purple)}
 </style>
 <link rel="stylesheet" href="assets/brand-links.css">
 <link rel="stylesheet" href="assets/footer-warning.css">
+<link rel="stylesheet" href="assets/legal.css">
 </head>
 <body>
 <script data-inline="assets/age/gate.js">
@@ -446,7 +458,7 @@ main img.pending { visibility: hidden }
   <div class="shell header-layout">
     <a class="logo" href="#top" aria-label="Культура — главная" data-label-en="Cultura — Home"><span class="logo-art" aria-hidden="true"></span></a>
     <button class="menu-toggle" aria-label="Меню" data-label-en="Menu" aria-expanded="false" aria-controls="primary">☰</button>
-    <nav id="primary" aria-label="Главное меню" data-label-en="Main navigation"><details class="company-menu"><summary><span data-ru="О компании" data-en="About">О компании</span></summary><div><a href="about.html" data-href-en="about-en.html"><span data-ru="Культура" data-en="Cultura">Культура</span></a><a href="about.html#production" data-href-en="about-en.html#production"><span data-ru="Производство" data-en="Production">Производство</span></a><a href="contacts.html" data-href-en="contacts-en.html" data-ru="Контакты" data-en="Contacts">Контакты</a></div></details><a href="brands.html" data-href-en="brands-en.html" data-ru="Бренды" data-en="Brands">Бренды</a><span class="menu-news" data-ru="Новости" data-en="News">Новости</span></nav>
+    <nav id="primary" aria-label="Главное меню" data-label-en="Main navigation"><details class="company-menu"><summary><span data-ru="О компании" data-en="About">О компании</span></summary><div><a href="about.html" data-href-en="about-en.html"><span data-ru="Культура" data-en="Cultura">Культура</span></a><a href="about.html#production" data-href-en="about-en.html#production"><span data-ru="Производство" data-en="Production">Производство</span></a><a href="contacts.html" data-href-en="contacts-en.html" data-ru="Контакты" data-en="Contacts">Контакты</a></div></details><a href="brands.html" data-href-en="brands-en.html" data-ru="Бренды" data-en="Brands">Бренды</a><a href="news.html" data-href-en="news-en.html" data-ru="Новости" data-en="News">Новости</a></nav>
     <nav class="language" aria-label="Язык" data-label-en="Language"><a href="?lang=ru" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский" aria-current="true">RU</a><span aria-hidden="true"> / </span><a href="?lang=en" data-lang="en" lang="en" hreflang="en" aria-label="English">EN</a></nav>
   </div>
 </header>
@@ -500,11 +512,49 @@ main img.pending { visibility: hidden }
     <p data-ru="Компания имеет право использовать охраняемое наименование места происхождения товара <strong>«Русская водка»</strong>." data-en="The company has the right to use the protected appellation of origin <strong>“Russian Vodka”</strong>.">Компания имеет право использовать охраняемое наименование места происхождения товара <strong>«Русская водка»</strong>.</p>
   </div>
 </section>
-<section id="news" class="news section" aria-labelledby="news-title"><div class="shell news-shell"><div class="section-header"><h2 id="news-title" data-ru="Новости компании" data-en="Company news">Новости компании</h2></div><div class="news-grid">
-<article class="news-card news-lead"><a class="news-link" href="https://culturarus.com/news/press-relizy/vodka-moskovskaya-poluchila-pravo-markirovki-rossijskim-znakom-kachestva-eshhyo-na-tri-goda/" hreflang="ru" data-title-en="Read the original article in Russian" target="_blank" rel="noopener noreferrer"><div class="news-image editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/media/news-quality.webp" alt="" width="990" height="556"></div><div class="news-copy"><time datetime="2026-12-15" data-ru="15.12.2026" data-en="15 December 2026">15.12.2026</time><h3 data-ru="Водка MOSKOVSKAYA получила право маркировки Российским Знаком качества ещё на три года" data-en="MOSKOVSKAYA vodka retains the Russian Quality Mark for another three years">Водка MOSKOVSKAYA получила право маркировки Российским Знаком качества ещё на три года</h3></div></a></article>
-<article class="news-card"><a class="news-link" href="https://culturarus.com/news/vodka-russkaya-poluchila-pravo-markirovki-rossijskim-znakom-kachestva-eshhyo-na-tri-goda/" hreflang="ru" data-title-en="Read the original article in Russian" target="_blank" rel="noopener noreferrer"><div class="news-image editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/media/news-organic.webp" alt="" width="990" height="556"></div><div class="news-copy"><time datetime="2026-11-02" data-ru="02.11.2026" data-en="2 November 2026">02.11.2026</time><h3 data-ru="Водка «РУССКАЯ» получила право маркировки Российским Знаком качества ещё на три года" data-en="RUSSKAYA vodka retains the Russian Quality Mark for another three years">Водка «РУССКАЯ» получила право маркировки Российским Знаком качества ещё на три года</h3></div></a></article>
-<article class="news-card"><a class="news-link" href="https://culturarus.com/news/stolichnaya-organic-pervaya-organicheskaya-vodka-v-linejke-brenda-stolichnaya/" hreflang="ru" data-title-en="Read the original article in Russian" target="_blank" rel="noopener noreferrer"><div class="news-image editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/media/news-flavor.webp" alt="" width="990" height="556"></div><div class="news-copy"><time datetime="2026-10-12" data-ru="12.10.2026" data-en="12 October 2026">12.10.2026</time><h3 data-ru="STOLICHNAYA ORGANIC – первая органическая водка в линейке бренда STOLICHNAYA" data-en="STOLICHNAYA ORGANIC — the first organic vodka in the STOLICHNAYA range">STOLICHNAYA ORGANIC – первая органическая водка в линейке бренда STOLICHNAYA</h3></div></a></article>
-<article class="news-card"><a class="news-link" href="https://culturarus.com/news/vkus-zhizni-rasshiryaet-linejku-5-novyh-molodyozhnyh-vkusov/" hreflang="ru" data-title-en="Read the original article in Russian" target="_blank" rel="noopener noreferrer"><div class="editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/fast/news-main.webp" width="990" height="556" alt=""></div><div class="news-copy"><time datetime="2026-06-30" data-ru="30.06.2026" data-en="30 June 2026">30.06.2026</time><h3 data-ru="«Вкус жизни» расширяет линейку — 5 новых молодёжных вкусов" data-en="Taste of Life expands its range with five new flavors">«Вкус жизни» расширяет линейку — 5 новых молодёжных вкусов</h3></div></a></article>
+<section id="news" class="news section" aria-labelledby="news-title"><div class="shell news-shell"><div class="section-header"><h2 id="news-title" data-ru="Новости компании" data-en="Company news">Новости компании</h2><a class="news-action" href="news.html" data-href-en="news-en.html" data-ru="Все новости" data-en="All news">Все новости</a></div><div class="news-grid">
+<!-- news:start -->
+<article class="news-card news-lead">
+  <a class="news-link" href="article.html?id=32340" data-href-en="article-en.html?id=32340">
+    <div class="editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/news/moskovskaya-crystal.webp" width="990" height="556" alt=""></div>
+    <div class="news-copy">
+      <time datetime="2026-12-15" data-ru="15 декабря 2026" data-en="15 December 2026">15 декабря 2026</time>
+      <h3 data-ru="«Moskovskaya» сохранит Российский Знак качества ещё на три года" data-en="“Moskovskaya” vodka retains the Russian Quality Mark for another three years">«Moskovskaya» сохранит Российский Знак качества ещё на три года</h3>
+      <p data-ru="В ноябре Роскачество провело лабораторные испытания и проверило производство в Брянске." data-en="In November, Roskachestvo conducted laboratory tests and audited the production facility in Bryansk.">В ноябре Роскачество провело лабораторные испытания и проверило производство в Брянске.</p><span class="news-action" data-ru="Читать далее" data-en="Read more">Читать далее</span>
+    </div>
+  </a>
+</article>
+<article class="news-card">
+  <a class="news-link" href="article.html?id=32279" data-href-en="article-en.html?id=32279">
+    <div class="editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/news/russkaya-close.webp" width="990" height="556" alt=""></div>
+    <div class="news-copy">
+      <time datetime="2026-11-02" data-ru="2 ноября 2026" data-en="2 November 2026">2 ноября 2026</time>
+      <h3 data-ru="«Русская» сохранит Знак качества ещё на три года" data-en="“Russkaya” vodka retains the Russian Quality Mark for another three years">«Русская» сохранит Знак качества ещё на три года</h3>
+      
+    </div>
+  </a>
+</article>
+<article class="news-card">
+  <a class="news-link" href="article.html?id=32236" data-href-en="article-en.html?id=32236">
+    <div class="editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/news/organic-warm-glass.webp" width="990" height="556" alt=""></div>
+    <div class="news-copy">
+      <time datetime="2026-10-12" data-ru="12 октября 2026" data-en="12 October 2026">12 октября 2026</time>
+      <h3 data-ru="«Stolichnaya» выпустила первую органическую водку" data-en="“Stolichnaya Organic” — the first organic vodka in the “Stolichnaya” range">«Stolichnaya» выпустила первую органическую водку</h3>
+      
+    </div>
+  </a>
+</article>
+<article class="news-card">
+  <a class="news-link" href="article.html?id=32065" data-href-en="article-en.html?id=32065">
+    <div class="editorial"><img fetchpriority="low" class="pending" loading="lazy" decoding="async" src="assets/news/32065.webp" width="990" height="556" alt=""></div>
+    <div class="news-copy">
+      <time datetime="2026-06-30" data-ru="30 июня 2026" data-en="30 June 2026">30 июня 2026</time>
+      <h3 data-ru="Пять новых вкусов в линейке «Вкус жизни»" data-en="Taste of Life expands its range with five new flavors">Пять новых вкусов в линейке «Вкус жизни»</h3>
+      
+    </div>
+  </a>
+</article>
+<!-- news:end -->
 </div></div></section>
 </main>
 <script data-inline="assets/first-view.js">
@@ -563,7 +613,11 @@ main img.pending { visibility: hidden }
 })();
 </script>
 <script src="assets/brand-links.js"></script>
-<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="#top" aria-label="Культура — главная" data-label-en="Cultura — Home"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала" data-label-en="Footer navigation"><details class="company-menu"><summary><span data-ru="О компании" data-en="About">О компании</span></summary><div><a href="about.html" data-href-en="about-en.html"><span data-ru="Культура" data-en="Cultura">Культура</span></a><a href="about.html#production" data-href-en="about-en.html#production"><span data-ru="Производство" data-en="Production">Производство</span></a><a href="contacts.html" data-href-en="contacts-en.html" data-ru="Контакты" data-en="Contacts">Контакты</a></div></details><a href="brands.html" data-href-en="brands-en.html" data-ru="Бренды" data-en="Brands">Бренды</a><span class="menu-news" data-ru="Новости" data-en="News">Новости</span></nav></div><div class="footer-bottom"><span data-ru="© Культура" data-en="© Cultura">© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p><p class="footer-warning" lang="en">Excessive alcohol consumption is harmful to your health.</p></footer>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" href="#top" aria-label="Культура — главная" data-label-en="Cultura — Home"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Меню подвала" data-label-en="Footer navigation"><details class="company-menu"><summary><span data-ru="О компании" data-en="About">О компании</span></summary><div><a href="about.html" data-href-en="about-en.html"><span data-ru="Культура" data-en="Cultura">Культура</span></a><a href="about.html#production" data-href-en="about-en.html#production"><span data-ru="Производство" data-en="Production">Производство</span></a><a href="contacts.html" data-href-en="contacts-en.html" data-ru="Контакты" data-en="Contacts">Контакты</a></div></details><a href="brands.html" data-href-en="brands-en.html" data-ru="Бренды" data-en="Brands">Бренды</a><a href="news.html" data-href-en="news-en.html" data-ru="Новости" data-en="News">Новости</a></nav></div><div class="footer-bottom"><div class="legal-links">
+<a href="https://www1.fips.ru/registers-doc-view/fips_servlet?DB=RUTM&amp;DocNumber=714396&amp;TypeFile=html" target="_blank" rel="noopener noreferrer" data-ru="Права на товарный знак «Культура»" data-en="Cultura trademark rights">Права на товарный знак «Культура»</a>
+<a href="politika-obrabotki-personalnyh-dannyh.html" target="_blank" rel="noopener noreferrer" data-ru="Политика в отношении обработки персональных данных" data-en="Personal data processing policy (RU)">Политика в отношении обработки персональных данных</a>
+<a href="politika-ispolzovaniya-fajlov-cookie.html" target="_blank" rel="noopener noreferrer" data-ru="Политика использования файлов cookie" data-en="Cookie policy (RU)">Политика использования файлов cookie</a>
+</div><span data-ru="© Культура" data-en="© Cultura">© Культура</span><span>18+</span></div></div><p class="footer-warning" lang="ru"><img src="assets/alcohol-warning.svg" width="711" height="95" alt="Чрезмерное употребление алкоголя вредит вашему здоровью."></p><p class="footer-warning" lang="en">Excessive alcohol consumption is harmful to your health.</p></footer>
 <script>
 (() => {
   const reduced=matchMedia('(prefers-reduced-motion: reduce)');

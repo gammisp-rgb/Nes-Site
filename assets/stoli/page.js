@@ -96,6 +96,15 @@
    window.scrollTo({top:window.scrollY+region.getBoundingClientRect().top-header+steps[next].from+2,behavior:'instant'});
    update();
  }
+ async function openOrganic(){
+   if(location.hash!=='#organic')return;
+   await document.fonts.ready;
+   if(location.hash!=='#organic')return;
+   layout();
+   go(3);
+ }
+ window.addEventListener('load',openOrganic,{once:true});
+ window.addEventListener('hashchange',openOrganic);
  document.querySelectorAll('[data-choice]').forEach(b=>b.onclick=e=>{
    e.preventDefault();go(+b.dataset.choice);
    if(b.tagName==='A')options[index].focus({preventScroll:true});
