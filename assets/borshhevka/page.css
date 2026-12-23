@@ -1,0 +1,52 @@
+/* Each original photograph is 634 × 890. Frame the bottle without changing the source. */
+.brand-borshhevka .bottle-photo{
+  position:relative;display:block;flex:none;
+  width:auto;height:auto;aspect-ratio:210/610;
+  overflow:hidden;
+}
+.brand-borshhevka .bottle-photo img{
+  position:absolute;display:block;top:-44.43%;left:-103.33%;
+  width:301.91%;height:auto;max-width:none;transform:none;
+  filter:none;view-transition-name:none;
+}
+.brand-borshhevka .original img{left:-104.76%}
+.brand-borshhevka .signature h1{mix-blend-mode:multiply}
+.cover .spiced{mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22217%20271%20210%20610%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%3Cpath%20fill%3D%22white%22%20d%3D%22M322%20273%20C347%20273%20371%20279%20371%20288%20Q371%20292%20369%20297%20L359%20319%20Q370%20323%20370%20327%20C370%20335%20355%20341%20355%20353%20L358%20447%20Q358%20466%20373%20476%20C410%20500%20419%20531%20420%20573%20L420%20801%20Q419%20844%20393%20870%20C381%20880%20263%20880%20251%20870%20Q225%20844%20224%20801%20V574%20C224%20532%20235%20500%20272%20476%20Q287%20466%20287%20447%20L289%20353%20C289%20341%20275%20335%20275%20327%20Q275%20322%20286%20319%20L276%20297%20Q274%20292%20274%20288%20C274%20279%20298%20273%20322%20273Z%22%2F%3E%0A%3C%2Fsvg%3E") center/100% 100% no-repeat}
+.cover .original{mask:url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%22220%20271%20210%20610%22%20preserveAspectRatio%3D%22none%22%3E%0A%20%20%3Cpath%20fill%3D%22white%22%20d%3D%22M324%20274%20C349%20274%20374%20281%20374%20289%20Q374%20293%20371%20299%20L362%20326%20Q362%20329%20365%20331%20C369%20334%20368%20341%20362%20345%20Q359%20347%20359%20354%20L362%20431%20Q362%20450%20370%20453%20C405%20470%20421%20495%20423%20531%20L427%20582%20V792%20Q427%20835%20406%20860%20Q399%20869%20389%20871%20C361%20879%20289%20879%20259%20870%20Q250%20867%20242%20854%20Q224%20830%20224%20792%20V575%20L227%20530%20Q230%20480%20280%20454%20Q288%20451%20288%20431%20L290%20354%20Q290%20347%20284%20343%20C280%20338%20281%20333%20285%20331%20Q288%20329%20286%20324%20L276%20298%20Q274%20293%20274%20289%20C274%20281%20298%20274%20324%20274Z%22%2F%3E%0A%3C%2Fsvg%3E") center/100% 100% no-repeat}
+.brand-borshhevka .lineup{justify-content:space-between}
+.brand-borshhevka .lineup a{width:31%;height:auto;filter:drop-shadow(3px 7px 7px #24160847)}
+.brand-borshhevka .lineup .bottle-photo{flex:none;width:min(100%,26svh)}
+.brand-borshhevka .lineup a:before{width:106%;bottom:-1.2%;height:4%;background:radial-gradient(ellipse,#1c110bb3,transparent 70%)}
+.brand-borshhevka #range{padding:0;text-align:left;touch-action:pan-y pinch-zoom}
+.brand-borshhevka .featured .bottle-photo{height:100%;width:auto;max-height:72vw}
+.brand-borshhevka .featured{align-items:center}
+.brand-borshhevka .slides article h2{line-height:1.15;text-wrap:balance}
+.brand-borshhevka #recipes{scroll-margin-top:calc(var(--header) + 18px)}
+.brand-borshhevka .production{margin-bottom:0}
+.brand-borshhevka .production img{height:auto}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ .lineup .bottle-photo{transition:translate .25s ease}
+ .lineup a:hover .bottle-photo{translate:0 -6px}
+}
+@media(max-width:760px){
+ .brand-borshhevka .lineup{align-items:flex-end}
+ .brand-borshhevka .lineup .bottle-photo{width:min(100%,15svh)}
+ .brand-borshhevka .switches{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+ .brand-borshhevka #range .switches button{font-size:clamp(12px,3.55vw,15px);padding:0 2px;line-height:1.2}
+ .brand-borshhevka .slides article{grid-template-areas:"name" "photo" "copy";row-gap:12px}
+ .brand-borshhevka .slides article h2{font-size:clamp(22px,6.2vw,28px)}
+ .brand-borshhevka .product-copy{font-size:15px}
+}
+@media(max-height:560px) and (min-width:761px){
+ .brand-borshhevka .slides .featured{height:48svh}
+}
+@media(min-width:761px){
+  .brand-borshhevka .slides .details{
+    align-self:start;
+    padding-top:clamp(0px,min(17svh - 40px,14vw - 48px),124px);
+  }
+  .brand-borshhevka .slides article h2{margin-bottom:clamp(18px,4svh,40px)}
+}
+@media(max-width:760px){
+  .brand-borshhevka .slides article{align-content:start;padding-top:clamp(10px,2svh,18px)}
+}

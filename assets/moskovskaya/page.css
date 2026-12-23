@@ -14,10 +14,12 @@
 .lineup a{width:42%;height:78%}
 .lineup a:first-child img{view-transition-name:moskovskaya}
 .lineup a:first-child img.mirror{view-transition-name:none}
-#range{
+.range-bottles{
   display:grid;
   grid-template-columns:repeat(3,minmax(0,1fr));
   align-items:center;
+}
+#range{
   min-height:calc(100svh - var(--header));
   max-width:1100px;
   padding-block:var(--space);

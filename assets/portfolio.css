@@ -1,0 +1,107 @@
+.brand-borshhevka{--scene:url(borshhevka/1.jpg)}
+.brand-sedoj-kavkaz{--scene:url(sedoj-kavkaz/0.jpg)}
+.brand-radix{--scene:url(radix/1.jpg)}
+.brand-starka{--scene:url(starka/1.jpg)}
+.brand-vkus-zhizni{--scene:url(vkus-zhizni/1.jpg)}
+.portfolio .cover::after{background:linear-gradient(90deg,white 4%,#ffffffe6 33%,transparent 66%),linear-gradient(0deg,white,transparent 16%)}
+.portfolio .signature h1{width:min(72%,360px)}
+.brand-radix .signature h1,.brand-vkus-zhizni .signature h1{mix-blend-mode:multiply}
+.brand-starka .signature h1,.brand-vkus-zhizni .signature h1{width:min(61%,295px)}
+.portfolio .lineup a{width:100%;gap:3%;align-items:end}
+.portfolio .lineup a:before{width:75%}
+.portfolio .lineup span{position:relative;display:block;height:100%;min-width:0;flex:0 1 36%}
+.portfolio .lineup .mirror{position:absolute;filter:blur(1px)}
+.brand-vkus-zhizni .lineup span{flex-basis:18%}
+.brand-vkus-zhizni .lineup a{gap:2%}
+.brand-radix .lineup span{flex-basis:26%}
+.portfolio #history .still img{max-width:100%}
+.brand-sedoj-kavkaz .cover::before{left:34%;background-position:34% center;background-size:cover}
+.brand-sedoj-kavkaz .cover::after{background:linear-gradient(90deg,white 34%,transparent 54%),linear-gradient(0deg,white,transparent 10%)}
+.brand-sedoj-kavkaz .lineup a:before{display:none}
+.brand-sedoj-kavkaz .signature{width:41%}
+.production{width:min(88%,1024px);margin:0 auto var(--space)}
+.production img{width:100%;display:block}
+.products{display:grid;grid-template-columns:repeat(var(--columns),minmax(0,1fr));gap:clamp(38px,5vw,86px) 2vw;align-items:start}
+.formats-group+.formats-group{border-top:1px solid #3d024c22;padding-top:var(--space)}
+.item{min-width:0;position:relative}
+.item>img{display:block;object-fit:contain;object-position:bottom;width:100%;height:min(32vw,48svh,460px)}
+.brand-radix .item>img{height:min(27vw,42svh,395px)}
+.brand-sedoj-kavkaz .item>img,.brand-starka .item>img{height:min(50vw,58svh,560px)}
+.brand-starka .item:first-child>img{transform:scale(.8);transform-origin:bottom}
+.brand-vkus-zhizni .formats-group:first-of-type .item>img{width:160%;max-width:none;margin-left:-30%;height:min(32vw,48svh,460px)}
+.brand-vkus-zhizni .formats-group:first-of-type .item{overflow:hidden}
+.variant{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:18px;font:500 clamp(14px,1.2vw,18px)/1.4 Montserrat,Arial,sans-serif;color:var(--brand-purple);text-wrap:balance}
+.variant>span{font-size:.92em;color:var(--ink)}
+.item dialog{position:fixed;inset:0;margin:auto;padding:clamp(24px,4vw,60px);border:0;width:min(92vw,840px);max-height:90svh;color:var(--ink);background:white}
+.item dialog::backdrop{background:#160c20a6}
+body:has(.item dialog[open]){overflow:hidden}
+#range .dismiss{position:absolute;right:6px;top:6px;width:48px;font:300 35px/1 Arial;cursor:pointer}
+.flavor{display:grid;align-items:center;grid-template-columns:32% 1fr;gap:var(--gap);text-align:left;font:400 clamp(15px,1.25vw,18px)/1.6 Montserrat,Arial,sans-serif}
+.flavor h3{font-size:1.35em;margin:0 0 16px}
+.flavor img{width:100%;height:min(45vh,380px);object-fit:contain}
+.flavor p{margin:0 0 16px}
+.brand-vkus-zhizni .products{row-gap:0}
+.brand-vkus-zhizni .item{
+  display:grid;grid-row:span 4;grid-template-rows:subgrid;
+  justify-items:center;align-items:center;
+  font:500 clamp(14px,1.2vw,18px)/1.4 Montserrat,Arial,sans-serif;
+}
+.brand-vkus-zhizni .item>img{justify-self:start}
+.flavor-name{color:var(--brand-purple);margin:18px 0 12px;text-wrap:balance}
+#range .more{
+  min-height:40px;padding:8px 18px;border:1px solid var(--brand-purple);
+  border-radius:24px;color:var(--brand-purple);font:600 14px/1.3 Manrope,Arial,sans-serif;
+  cursor:pointer;transition:background .2s,color .2s;
+}
+#range .more:is(:hover,:focus-visible){background:var(--brand-purple);color:white}
+#range .more:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.volume{margin-top:9px;color:var(--ink);font-size:.92em}
+@media(max-width:760px){
+  .brand-vkus-zhizni .item:nth-child(n+3)>img{margin-top:32px}
+  #range .more{min-height:44px;padding-inline:14px}
+}
+@media(max-width:760px){
+ .portfolio .cover::after{background:linear-gradient(white 30%,#fffffff2 41%,transparent 67%,transparent 90%,white)}
+ .portfolio .signature h1{width:min(66%,240px)}
+ .brand-vkus-zhizni .signature h1,.brand-starka .signature h1{width:min(53%,210px)}
+ .portfolio .lineup a{height:100%}
+ .brand-sedoj-kavkaz .signature{width:100%}
+ .brand-sedoj-kavkaz .cover::before{inset:44% 0 0;background-position:38% center}
+ .brand-sedoj-kavkaz .cover::after{background:linear-gradient(white 44%,transparent 49%,transparent 93%,white)}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:32px 12px}
+ .products .item:nth-child(odd):last-child{grid-column:1/-1;width:calc(50% - 6px);justify-self:center}
+ .item>img,.brand-vkus-zhizni .formats-group:first-of-type .item>img,.brand-radix .item>img{height:min(65vw,335px)}
+ .flavor{grid-template-columns:1fr}
+ .flavor img{height:min(32svh,250px)}
+ .flavor h3{text-align:center}
+}
+
+.portfolio .lineup a:first-child img{view-transition-name:none}
+.brand-borshhevka .cover::after{background:linear-gradient(90deg,white 2%,#ffffffe6 35%,transparent 66%),linear-gradient(0deg,white,transparent 16%)}
+@media(min-width:761px){
+ .brand-sedoj-kavkaz .cover::before{left:36%;background-position:30% center}
+ .brand-sedoj-kavkaz .cover::after{background:linear-gradient(90deg,white 36%,transparent 51%),linear-gradient(0deg,white,transparent 12%)}
+}
+@media(max-width:760px){
+ .brand-borshhevka .cover::after{background:linear-gradient(white 30%,#fffffff2 41%,transparent 67%,transparent 90%,white)}
+ .brand-vkus-zhizni .lineup a{height:min(68vw,100%)}
+}
+.brand-radix .item .more{margin-top:20px}
+.brand-radix .variant{margin-top:12px;gap:4px;overflow-wrap:anywhere}
+.brand-radix .strength{white-space:nowrap;font-variant-numeric:tabular-nums}
+.brand-radix .flavor h3{line-height:1.35;color:var(--brand-purple)}
+@media(min-width:761px) and (max-width:1000px){
+  .brand-radix .products{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+
+.brand-zhivoj-retsept{--scene:url(zhivoj-retsept/bg.jpg)}
+.brand-zhivoj-retsept .cover::before{transform:scale(-1.02,1.02);filter:blur(2px)}
+.brand-zhivoj-retsept .lineup{align-items:center}
+.brand-zhivoj-retsept .lineup a{height:100%;margin:0}
+.brand-zhivoj-retsept .lineup span{flex-basis:100%}
+.brand-zhivoj-retsept .lineup img{object-position:center}
+.brand-zhivoj-retsept .lineup a::before,.brand-zhivoj-retsept .still::before{display:none}
+.brand-zhivoj-retsept .bottle-history .still{height:auto}
+.brand-zhivoj-retsept .bottle-history .still img{height:auto;max-width:410px}
+.brand-zhivoj-retsept .products .item:only-child{width:min(100%,440px);justify-self:center}
+.brand-zhivoj-retsept .item>img{height:auto}

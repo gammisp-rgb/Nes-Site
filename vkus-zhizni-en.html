@@ -1,0 +1,624 @@
+<!doctype html>
+<html class="age-pending" lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex,nofollow">
+  <title>«Taste of Life» — Cultura</title>
+  <style>
+@font-face{font-family:Manrope;src:url('assets/media/manrope-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+@font-face{font-family:Manrope;src:url('assets/media/manrope-bold.ttf') format('truetype');font-weight:700;font-display:swap}
+@font-face{font-family:Montserrat;src:url('assets/media/montserrat-regular.ttf') format('truetype');font-weight:400;font-display:swap}
+:root{--brand-purple:#3d024c;--ink:#172a2c;--soft:#516565;--accent:#89232c;--paper:#f2f5f4;--gutter:clamp(22px,6.1vw,110px);--shell:1600px;--header:86px}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:var(--header)}body{margin:0;color:var(--ink);background:white;font:400 16px/1.6 Manrope,Arial,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:2px solid #9a2935;outline-offset:5px}button{font:inherit;cursor:pointer}img{display:block;max-width:100%;height:auto}.shell{width:min(calc(100% - var(--gutter)*2),var(--shell));margin-inline:auto}.skip{position:fixed;top:-100px;left:1rem;background:white;padding:10px;z-index:100}.skip:focus{top:1rem}.header{height:var(--header);position:sticky;top:0;z-index:30;background:#ffffffed;backdrop-filter:blur(16px);border-bottom:1px solid #dfe5e3}.header-layout{height:100%;display:flex;align-items:center;justify-content:space-between;gap:40px}.logo{width:205px;flex-shrink:0}.header #primary,.footer nav{display:flex;gap:clamp(20px,3vw,48px);align-items:center}.header #primary a,.footer nav a{font-size:14px;white-space:nowrap;position:relative}.header #primary a:after{content:"";position:absolute;left:0;right:100%;bottom:-6px;background:var(--accent);height:1px;transition:right .25s}.header #primary a:hover:after{right:0}.language{display:flex;align-items:center;gap:8px;white-space:nowrap;font-size:12px;color:#85918f}.language a{color:inherit;padding:5px 0}.language a[aria-current=true]{color:var(--ink);font-weight:700}.menu-toggle{display:none;border:0;background:transparent;font-size:24px;color:var(--ink)}
+:root{--logo-image:url("assets/media/cultura.png")}
+.logo-art{display:block;width:100%;aspect-ratio:806/137;background:var(--logo-image) left top/100% auto no-repeat}
+.footer{background:#e7eeea;padding:55px 0 28px}
+.footer-top{display:flex;gap:35px;align-items:center;justify-content:space-between}
+.footer-bottom{display:flex;justify-content:space-between;gap:24px;border-top:1px solid #cad7d0;padding-top:24px;margin-top:44px;font-size:12px;color:#526960}
+.header #primary [aria-current=page]{color:var(--brand-purple);font-weight:700}
+@media(max-width:980px){:root{--header:76px}.header-layout{gap:20px}.logo{width:172px}.header #primary{gap:20px}.footer nav{gap:20px}}
+@media(max-width:760px){:root{--header:68px;--gutter:24px}.header-layout{gap:13px}.logo{width:148px;margin-right:auto}.menu-toggle{display:block;order:2}.language{order:1}.header #primary{display:none;position:absolute;top:var(--header);inset-inline:0;background:white;box-shadow:0 13px 24px #172a2a19;padding:22px var(--gutter);flex-direction:column;align-items:flex-start;gap:23px}.header #primary.open{display:flex}.header #primary a{font-size:16px}.footer-top{align-items:flex-start;flex-direction:column}.footer nav{flex-wrap:wrap;gap:15px 26px}.footer-bottom{flex-direction:column;gap:9px}}
+@media(max-width:360px){:root{--gutter:17px}.logo{width:130px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+</style>
+  <style data-inline="assets/about-fonts.css">
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/lora-italic-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/lora-italic-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/lora-normal-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Lora';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url(assets/lora-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/montserrat-normal-cyrillic.woff2) format('woff2');
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116;
+}
+@font-face {
+  font-family: 'Montserrat';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url(assets/montserrat-normal-latin.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+</style>
+  <style data-inline="assets/about.css">
+.about-page {
+  width: min(calc(100% - 48px), 863px);
+  margin: 0 auto;
+  padding: 24px 0 64px;
+  color: #444;
+  font: 400 18px/1.625 Montserrat, Arial, sans-serif;
+}
+.about-page h1, .about-page h3 {
+  font-family: Lora, Georgia, serif;
+  font-weight: 400;
+  color: #3d024c;
+}
+.about-page h1 { font-size: 45px; line-height: 1.25; margin: 0 0 24px; }
+.about-page h2 {
+  color: #0d0021;
+  font: 400 33px/1.27 Montserrat, Arial, sans-serif;
+  margin: 0 0 18px;
+}
+.about-page h3 { font-size: 28px; line-height: 1.29; margin: 0 0 14px; }
+.about-hero-engraving { margin: 0 0 54px; }
+.about-hero-engraving img { width: 100%; }
+.about-section { margin: 0 0 55px; }
+.about-section > h2:first-child { margin-bottom: 48px; }
+.about-section.about-production > h2 { margin-bottom: 18px; }
+.about-prose h3:not(:first-child) { margin-top: 54px; }
+.about-rule { border: 0; border-top: 2px double #444; margin: 0 0 44px; }
+.about-columns {
+  display: grid;
+  grid-template-columns: minmax(0, 40%) minmax(0, 40%);
+  column-gap: 18%;
+  align-items: center;
+  margin-bottom: 30px;
+}
+.about-prose p { margin: 0 0 30px; }
+.about-prose blockquote {
+  margin: 30px 40px 54px;
+  color: #3d024c;
+  font: italic 400 28px/34px Lora, Georgia, serif;
+}
+.about-prose blockquote p { margin: 0; }
+.about-certificate { margin: 20px 0 0; }
+.about-certificate img { width: 100%; }
+.about-page a:hover { text-decoration: underline; }
+.about-policy { margin-top: 86px; color: #3d024c; }
+.about-contacts { margin-bottom: 12px; }
+.about-contacts > h2:first-child { margin-bottom: 18px; }
+.about-contacts .about-rule { margin-bottom: 20px; }
+@media (max-width: 760px) {
+  .about-page { width: calc(100% - 40px); font-size: 16px; }
+  .about-page h1 { font-size: 36px; }
+  .about-page h2 { font-size: 26px; }
+  .about-page h3 { font-size: 22px; }
+  .about-hero-engraving { margin-bottom: 36px; }
+  .about-columns { grid-template-columns: minmax(0, 1fr); gap: 0; margin-bottom: 0; }
+  .about-prose blockquote { margin-inline: 16px; font-size: 23px; line-height: 1.35; }
+}
+
+.about-news {
+  margin-top: clamp(32px, 5vw, 72px);
+  color: var(--ink);
+  font-family: Manrope, Arial, sans-serif;
+}
+.about-news h2 {
+  margin: 0 0 clamp(20px, 2.5vw, 32px);
+  color: inherit;
+  font: 400 clamp(31px, 3.9vw, 66px)/1.03 Manrope, Arial, sans-serif;
+  letter-spacing: -.015em;
+}
+.about-news .news-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(14px, 2.1vw, 30px);
+}
+.about-news .news-card { min-width: 0; }
+.about-news .news-link { display: block; height: 100%; }
+.about-news .editorial {
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: #edf0ee;
+}
+.about-news .editorial img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform .45s;
+}
+.about-news .news-link:hover { text-decoration: none; }
+.about-news .news-link:hover img { transform: scale(1.025); }
+.about-news .news-link:hover h3 { color: var(--brand-purple); }
+.about-news time {
+  display: block;
+  margin: clamp(5px, 1.3vh, 14px) 0 8px;
+  color: #687b75;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: .045em;
+}
+.about-news h3 {
+  margin: 0;
+  color: inherit;
+  font: 500 clamp(15px, 1.45vw, 22px)/1.29 Manrope, Arial, sans-serif;
+}
+.about-news .news-lead { grid-column: 1 / -1; }
+.about-news .news-lead .news-link {
+  display: grid;
+  grid-template-columns: minmax(0, .82fr) minmax(0, 1.18fr);
+  align-items: center;
+  gap: clamp(18px, 3.25vw, 52px);
+  padding-bottom: clamp(12px, 2.4vh, 24px);
+  border-bottom: 1px solid #dde4de;
+}
+.about-news .news-lead h3 { font-size: clamp(20px, 2.6vw, 42px); line-height: 1.13; }
+.about-news .news-lead time { margin-top: 0; }
+@media (max-width: 760px) {
+  .about-news .news-grid { grid-template-columns: minmax(0, 1fr); }
+  .about-news .news-card:not(.news-lead) .news-link {
+    display: grid;
+    grid-template-columns: minmax(94px, .7fr) minmax(0, 1fr);
+    gap: 12px;
+    align-items: center;
+  }
+  .about-news .news-card:not(.news-lead) time { margin-top: 0; }
+}
+@media (max-width: 535px) {
+  .about-news .news-lead .news-link { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+}
+
+.about-page .text-link {
+  display: inline-flex;
+  gap: 38px;
+  align-items: center;
+  border-bottom: 1px solid currentColor;
+  padding: 0 0 8px;
+  margin-top: 12px;
+  color: var(--ink);
+  font: 400 15px/1.6 Manrope, Arial, sans-serif;
+}
+.about-page .text-link:hover { color: var(--accent); text-decoration: none; }
+.contacts-page { padding-bottom: clamp(56px, 8vw, 100px); }
+.contact-offices {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(26px, 6vw, 90px);
+  margin: clamp(30px, 5vw, 60px) 0;
+}
+.contact-office h2 { font-size: clamp(23px, 2.5vw, 31px); }
+.contact-office .about-rule { margin-bottom: 24px; }
+.contact-office address { font-style: normal; }
+.contact-office dl { margin: 0; }
+.contact-office dt { margin-top: 20px; font-weight: 700; }
+.contact-office dd { margin: 0; }
+.contact-office .text-link { margin-top: 4px; }
+.contact-return { margin-top: 20px; }
+@media (max-width: 760px) {
+  .contact-offices { grid-template-columns: minmax(0, 1fr); margin: 30px 0; }
+}
+</style>
+  <style>
+    html.age-pending { overflow: hidden; background: #244377 }
+    .age-pending body > :not(dialog, noscript) { opacity: 0 !important; pointer-events: none !important }
+    .age-pending noscript { display: block; padding: 2rem }
+  </style>
+  <style data-inline="assets/menu.css">
+.header #primary a, .footer nav a, .company-menu summary, .menu-news {
+  font-size: clamp(17px, 1.4vw, 21px);
+  white-space: nowrap;
+}
+.company-menu { position: relative; }
+.company-menu summary { list-style: none; cursor: pointer; }
+.company-menu summary::-webkit-details-marker { display:none; }
+.company-menu summary::after {
+  content: "";
+  display: inline-block;
+  margin: 0 0 .2em .6em;
+  width: .38em;
+  height: .38em;
+  border: solid currentColor;
+  border-width: 0 1.5px 1.5px 0;
+  transform: rotate(45deg);
+}
+.company-menu[open] summary::after { transform: rotate(225deg); vertical-align: middle; }
+.company-menu summary:hover, .company-menu[open] summary { color: var(--accent); }
+.company-menu > div {
+  position: absolute;
+  z-index: 4;
+  top: calc(100% + 12px);
+  left: -20px;
+  padding: 10px 20px;
+  background: white;
+  box-shadow: 0 8px 26px #172a2c20;
+}
+.footer .company-menu > div { top: auto; bottom: calc(100% + 12px); }
+.company-menu a { display: block; padding-block: 8px; }
+.company-menu a:hover { color: var(--accent); }
+.header #primary .company-menu a::after { display:none; }
+@media (min-width: 761px) and (max-width: 900px) {
+  .header-layout { gap: 12px; }
+  .header .logo { width: 144px; }
+  .header #primary, .footer nav { gap: 14px; }
+}
+@media (max-width: 760px) {
+  .header #primary { max-height: calc(100dvh - var(--header)); overflow-y: auto; }
+  .header #primary a, .header summary, .header .menu-news { font-size: 19px; }
+  .header .company-menu > div { position: static; box-shadow: none; padding: 8px 0 0 16px; }
+  .header #primary .company-menu a { font-size: 17px; }
+}
+</style>
+  <style data-inline="assets/age/gate.css">
+#age-gate {
+  --ink: #1d273b;
+  --paper: #fcfaf2;
+  --blue: #244377;
+  --gold: #a27437;
+  --span: clamp(510px, 47vw, 780px);
+  --height: clamp(155px, 13.2vw, 209px);
+  --gap: clamp(34px, 4vw, 65px);
+}
+
+#age-gate [hidden] { display: none !important }
+#age-gate::backdrop { background: #244377 }
+#age-gate[open] {
+  visibility: visible;
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: none;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  isolation: isolate;
+  color: var(--ink);
+  padding: 0;
+  background: radial-gradient(ellipse at 48% 45%, #33538e, var(--blue) 77%, #203c70);
+}
+#age-gate::before, #age-gate .ribbon::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj4KICA8ZmlsdGVyIGlkPSJwYXBlciIgeD0iMCIgeT0iMCIgd2lkdGg9IjEwMCUiIGhlaWdodD0iMTAwJSIgY29sb3ItaW50ZXJwb2xhdGlvbi1maWx0ZXJzPSJzUkdCIj4KICAgIDxmZVR1cmJ1bGVuY2UgdHlwZT0iZnJhY3RhbE5vaXNlIiBiYXNlRnJlcXVlbmN5PSIuMzYiIG51bU9jdGF2ZXM9IjMiIHN0aXRjaFRpbGVzPSJzdGl0Y2giIHJlc3VsdD0iZmluZSIvPgogICAgPGZlVHVyYnVsZW5jZSB0eXBlPSJmcmFjdGFsTm9pc2UiIGJhc2VGcmVxdWVuY3k9Ii4wNzUgLjA5IiBudW1PY3RhdmVzPSI0IiBzdGl0Y2hUaWxlcz0ic3RpdGNoIi8+CiAgICA8ZmVDb21wb3NpdGUgaW4yPSJmaW5lIiBvcGVyYXRvcj0iYXJpdGhtZXRpYyIgazI9Ii40OCIgazM9Ii41MiIvPgogICAgPGZlQ29sb3JNYXRyaXggdmFsdWVzPSIxLjUgMCAwIDAgLS4yNSAgMS41IDAgMCAwIC0uMjUgIDEuNSAwIDAgMCAtLjI1ICAwIDAgMCAwIDEiLz4KICA8L2ZpbHRlcj4KICA8cmVjdCB3aWR0aD0iMTAwJSIgaGVpZ2h0PSIxMDAlIiBmaWx0ZXI9InVybCgjcGFwZXIpIi8+Cjwvc3ZnPgo=);
+  mix-blend-mode: soft-light;
+  opacity: .24;
+  pointer-events: none;
+}
+#age-gate .age-stage {
+  display: grid;
+  place-items: center;
+  min-height: 100%;
+  padding: 42px 0;
+  overflow: clip;
+}
+#age-gate .ribbons {
+  width: var(--span);
+  display: grid;
+  gap: var(--gap);
+  transform: rotate(-6deg);
+}
+#age-gate .ribbon {
+  display: flex;
+  position: relative;
+  isolation: isolate;
+  width: calc(100% + 65vw);
+  min-height: var(--height);
+  background: var(--paper);
+  padding-block: 18px;
+}
+#age-gate .ribbon::before {
+  mix-blend-mode: multiply;
+  opacity: .042;
+  background-size: 410px 215px;
+}
+#age-gate .top {
+  margin-left: -65vw;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: calc(var(--height) * .52);
+  clip-path: polygon(0 0, 100% 0, calc(100% - var(--height) * .31) 50%, 100% 100%, 0 100%);
+}
+#age-gate .age-logo {
+  width: calc(var(--span) * .57);
+  height: auto;
+  mix-blend-mode: multiply;
+}
+#age-gate .age-glass {
+  width: calc(var(--span) * .17);
+  height: calc(var(--height) * .63);
+  border-right: 1px dashed #bda782;
+  padding-right: calc(var(--span) * .038);
+  margin-right: calc(var(--span) * .032);
+}
+#age-gate .bottom {
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding-left: calc(var(--span) * .09);
+  gap: 8px;
+  box-shadow: 0 3px 6px #0e23441a;
+}
+#age-gate h2 {
+  margin: 0;
+  font: normal clamp(23px, 2vw, 33px)/1.25 Georgia, "Times New Roman", serif;
+  letter-spacing: .025em;
+  text-transform: uppercase;
+}
+#age-gate [tabindex="-1"]:focus { outline: none }
+#age-gate .actions { display: flex; gap: clamp(26px, 3vw, 52px) }
+#age-gate button {
+  background: none;
+  border: none;
+  padding: 0;
+  font: 400 clamp(18px, 1.45vw, 24px)/1.3 Arial, sans-serif;
+  color: inherit;
+  cursor: pointer;
+  min-height: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: .64em;
+  transition: color .18s;
+}
+#age-gate .actions button { position: relative; min-width: 75px }
+#age-gate .actions button::before {
+  content: "";
+  width: 1.18em;
+  height: 1.18em;
+  border: 1.5px solid #838991;
+  border-radius: 5px;
+  background: #fffefa;
+  transition: background .18s, border-color .18s;
+}
+#age-gate .actions button::after {
+  content: "";
+  position: absolute;
+  left: .48em;
+  top: 50%;
+  width: .27em;
+  height: .58em;
+  border: solid white;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-62%) rotate(45deg);
+  opacity: 0;
+}
+#age-gate button:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px }
+@media (hover: hover) {
+  #age-gate button:hover { color: var(--gold) }
+  #age-gate .actions button:hover::before { background: var(--blue); border-color: var(--blue) }
+  #age-gate .actions button:hover::after { opacity: 1 }
+}
+#age-gate .back { text-decoration: underline; text-underline-offset: .29em; font-size: 16px }
+
+@media (max-width: 650px) {
+  #age-gate {
+    --span: 86vw;
+    --gap: 30px;
+    --height: clamp(118px, 33vw, 155px);
+  }
+  #age-gate .top { padding-right: 12vw }
+  #age-gate .age-logo { width: 53vw }
+  #age-gate .age-glass { width: 16vw; padding-right: 3vw; margin-right: 2vw }
+  #age-gate .bottom { padding-left: 7vw; gap: 5px }
+  #age-gate h2 { font-size: clamp(18px, 5.2vw, 25px); max-width: 82vw }
+  #age-gate .actions { gap: 18px }
+}
+@media (prefers-reduced-motion: no-preference) {
+  #age-gate .bottom { animation: age-arrive .76s cubic-bezier(.2,.8,.25,1) backwards }
+  @keyframes age-arrive { from { transform: translateX(75vw) } }
+}
+</style>
+<link rel="stylesheet" href="assets/stoli/page.css?v=range-title">
+<link rel="stylesheet" href="assets/brand-pages.css?v=range-title">
+<link rel="stylesheet" href="assets/footer-warning.css">
+<link rel="stylesheet" href="assets/portfolio.css?v=details">
+</head>
+<body class="brand-vkus-zhizni portfolio">
+<script data-inline="assets/age/gate.js">
+(() => {
+  const root = document.documentElement;
+  const key = 'nes-site:age18';
+  try {
+    if (sessionStorage.getItem(key) === 'yes') {
+      root.classList.remove('age-pending');
+      return;
+    }
+  } catch {
+    // Без доступа к хранилищу подтверждение действует на текущей странице.
+  }
+
+  const english = root.lang === 'en' || new URLSearchParams(location.search).get('lang') === 'en';
+  const copy = english
+    ? { question: 'Are you 18 or older?', yes: 'Yes', no: 'No', denied: 'For ages 18 and up only', back: 'Back to the question' }
+    : { question: 'Вам уже есть 18 лет?', yes: 'Да', no: 'Нет', denied: 'Вход только с 18 лет', back: 'Вернуться к вопросу' };
+
+  const dialog = document.createElement('dialog');
+  dialog.id = 'age-gate';
+  dialog.setAttribute('closedby', 'none');
+  dialog.lang = english ? 'en' : 'ru';
+  dialog.setAttribute('aria-labelledby', 'age-question');
+  dialog.innerHTML = `
+    <div class="age-stage">
+      <div class="ribbons">
+        <div class="ribbon top">
+          <img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5MCAxMTQiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI2E1NzczNyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIiBzdHJva2UtbGluZWpvaW49InJvdW5kIj4KICA8ZGVmcz4KICAgIDxwYXR0ZXJuIGlkPSJlbmdyYXZpbmciIHdpZHRoPSIzLjMiIGhlaWdodD0iMy4zIiBwYXR0ZXJuVW5pdHM9InVzZXJTcGFjZU9uVXNlIiBwYXR0ZXJuVHJhbnNmb3JtPSJyb3RhdGUoMzIpIj4KICAgICAgPHBhdGggZD0iTTEgMFYzLjMiIHN0cm9rZS13aWR0aD0iMS4xIi8+CiAgICA8L3BhdHRlcm4+CiAgPC9kZWZzPgogIDxnIHN0cm9rZS13aWR0aD0iMS45Ij4KICAgIDxlbGxpcHNlIGN4PSI0NSIgY3k9IjEyIiByeD0iMjIiIHJ5PSIzLjMiLz4KICAgIDxwYXRoIGQ9Ik0yMyAxMkMyMSAyMiAxNyAzMCAxOCA0MUMxOSA1MyAyOSA2MCA0MCA2M1E0My41IDY0IDQzLjUgNzBWOTJDNDMuNSA5OCAzNyA5OSAyNyAxMDFRMjEgMTAzIDI5IDEwNUMzNyAxMDcgNTMgMTA3IDYxIDEwNVE2OSAxMDMgNjMgMTAxQzUzIDk5IDQ2LjUgOTggNDYuNSA5MlY3MFE0Ni41IDY0IDUwIDYzQzYxIDYwIDcxIDUzIDcyIDQxQzczIDMwIDY5IDIyIDY3IDEyIi8+CiAgPC9nPgogIDxwYXRoIGQ9Ik0yMSAzN1E0NSA0MiA2OSAzN0M3MCA0OSA2MCA1OSA0NSA2MEMzMCA1OSAyMCA0OSAyMSAzN1oiIGZpbGw9InVybCgjZW5ncmF2aW5nKSIgc3Ryb2tlLXdpZHRoPSIxLjQiLz4KICA8cGF0aCBkPSJNMjEgMzdRNDUgMzIgNjkgMzdNMjYgMThRMjIgMzAgMjIgMzRNNjQgMTlMNjYgMjhNMzEgMTAzUTQ1IDEwNSA1OSAxMDMiLz4KICA8cGF0aCBkPSJNMjYgNDBRMjYgNDggMzUgNTQiIHN0cm9rZT0iI2ZjZmFmMiIgc3Ryb2tlLXdpZHRoPSIzLjQiLz4KICA8cGF0aCBkPSJNMjQgNDBRMjUgNDkgMzUgNTVNNjEgNTJRNjYgNDggNjcgNDJNNDEgNjZRNDUgNjggNDkgNjZNNDAgOTlRNDUgOTcgNTAgOTkiIHN0cm9rZS13aWR0aD0iMS4zIi8+Cjwvc3ZnPg0K" class="age-glass" alt="" decoding="sync">
+          <img src="data:image/webp;base64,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" class="age-logo" alt="" role="img" aria-label="${english ? 'Cultura' : 'Культура'}" decoding="sync" width="400" height="73">
+        </div>
+        <div class="ribbon bottom">
+          <h2 id="age-question" autofocus tabindex="-1">${copy.question}</h2>
+          <div class="actions">
+            <button type="button" class="yes">${copy.yes}</button>
+            <button type="button" class="no">${copy.no}</button>
+          </div>
+          <button type="button" class="back" hidden>${copy.back}</button>
+        </div>
+      </div>
+    </div>`;
+
+  const question = dialog.querySelector('#age-question');
+  const actions = dialog.querySelector('.actions');
+  const back = dialog.querySelector('.back');
+  function setDenied(denied) {
+    actions.hidden = denied;
+    back.hidden = !denied;
+    question.textContent = denied ? copy.denied : copy.question;
+    question.focus({ preventScroll: true });
+  }
+  // При закрытии системной кнопкой браузер не всегда позволяет отменить событие.
+  dialog.addEventListener('close', () => {
+    if (dialog.isConnected && !dialog.open) dialog.showModal();
+  });
+  dialog.addEventListener('cancel', event => event.preventDefault());
+  dialog.querySelector('.no').addEventListener('click', () => setDenied(true));
+  back.addEventListener('click', () => setDenied(false));
+  dialog.querySelector('.yes').addEventListener('click', () => {
+    try {
+      sessionStorage.setItem(key, 'yes');
+    } catch {
+      // Страница доступна и при отключённом sessionStorage.
+    }
+    dialog.close();
+    document.body.inert = false;
+    dialog.remove();
+    root.classList.remove('age-pending');
+    window.dispatchEvent(new Event('resize'));
+  });
+  document.body.inert = true;
+  document.body.append(dialog);
+  dialog.showModal();
+})();
+</script>
+<noscript>Enable JavaScript to confirm your age.</noscript>
+<a class="skip" href="#main">Skip to content</a>
+<header class="header">
+  <div class="shell header-layout">
+    <a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a>
+    <button class="menu-toggle" aria-expanded="false" aria-controls="primary" aria-label="Menu">☰</button>
+    <nav id="primary" aria-label="Main navigation"><details class="company-menu"><summary>About</summary><div><a href="about-en.html">Cultura</a><a href="about-en.html#production">Production</a><a href="contacts-en.html">Contacts</a></div></details><a aria-current="page" href="brands-en.html">Brands</a><a href="news-en.html">News</a></nav>
+    <nav class="language" aria-label="Language"><a href="vkus-zhizni.html" data-lang="ru" lang="ru" hreflang="ru" aria-label="Русский">RU</a><span aria-hidden="true"> / </span><a href="vkus-zhizni-en.html" data-lang="en" lang="en" hreflang="en" aria-label="English" aria-current="true">EN</a></nav>
+  </div>
+</header>
+
+<main id="main">
+<section class="cover">
+ <div class="shell stage">
+  <div class="signature"><h1><img src="assets/brands/12.jpg" alt="Taste of Life"></h1>
+   <p>Sweet Tinctures <strong>«Taste of Life»</strong> are drinks with a rich aroma and pleasant taste of Russian berries.</p>
+  </div>
+  <div class="lineup"><a href="#range" aria-label="Product range"><span><img src="assets/vkus-zhizni/4.png" alt="Taste of Life" fetchpriority="high"><img src="assets/vkus-zhizni/4.png" class="mirror" alt="" aria-hidden="true"></span><span><img src="assets/vkus-zhizni/5.png" alt="Taste of Life" fetchpriority="high"><img src="assets/vkus-zhizni/5.png" class="mirror" alt="" aria-hidden="true"></span><span><img src="assets/vkus-zhizni/6.png" alt="Taste of Life" fetchpriority="high"><img src="assets/vkus-zhizni/6.png" class="mirror" alt="" aria-hidden="true"></span><span><img src="assets/vkus-zhizni/7.png" alt="Taste of Life" fetchpriority="high"><img src="assets/vkus-zhizni/7.png" class="mirror" alt="" aria-hidden="true"></span><span><img src="assets/vkus-zhizni/8.png" alt="Taste of Life" fetchpriority="high"><img src="assets/vkus-zhizni/8.png" class="mirror" alt="" aria-hidden="true"></span></a></div>
+ </div>
+</section>
+<section class="chapter shell" id="history">
+ <figure class="bottle-history"><div class="still"><img src="assets/vkus-zhizni/4.png" alt="Taste of Life" loading="lazy"></div></figure>
+ <div><p>The juice-containing formula and the harmonious combination of ingredients fill every drop with the breath of nature. Natural ingredients give an interesting aftertaste and add delicious moments to the life.</p></div>
+</section>
+
+<section class="shell" id="range" aria-labelledby="range-title" style="--columns:5">
+ <h2 class="range-title" id="range-title">Product range</h2>
+ <section class="formats-group"><div class="products"><div class="item"><img src="assets/vkus-zhizni/14.jpg" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Cranberry</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-0" aria-label="Details — Cranberry">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-0" aria-labelledby="flavor-0-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/14.jpg" alt=""><div><h3 id="flavor-0-title"><strong>«Taste of Life»</strong><br>Cranberry</h3><p>The tartness of ripe cranberries contrasts with gentle sweetness. The flavour recalls northern berries picked after the first frost, with a clean berry finish.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/15.jpg" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Raspberry</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-1" aria-label="Details — Raspberry">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-1" aria-labelledby="flavor-1-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/15.jpg" alt=""><div><h3 id="flavor-1-title"><strong>«Taste of Life»</strong><br>Raspberry</h3><p>Ripe raspberries bring soft sweetness and natural acidity. The flavour recalls homemade raspberry jam with a fresh berry note.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/16.jpg" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Cherry</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-2" aria-label="Details — Cherry">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-2" aria-labelledby="flavor-2-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/16.jpg" alt=""><div><h3 id="flavor-2-title"><strong>«Taste of Life»</strong><br>Cherry</h3><p>Juicy cherry, a gentle acidity and a hint of astringency give the drink a rich, velvety finish reminiscent of cherry juice or a dark berry dessert.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/17.jpg" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Rowanberry with cognac</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-3" aria-label="Details — Rowanberry with cognac">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-3" aria-labelledby="flavor-3-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/17.jpg" alt=""><div><h3 id="flavor-3-title"><strong>«Taste of Life»</strong><br>Rowanberry with cognac</h3><p>Rowanberry brings a distinctive bitterness softened by the warm notes of cognac. The taste recalls autumn berries after the first frost.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/18.jpg" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Prune with cognac</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-4" aria-label="Details — Prune with cognac">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-4" aria-labelledby="flavor-4-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/18.jpg" alt=""><div><h3 id="flavor-4-title"><strong>«Taste of Life»</strong><br>Prune with cognac</h3><p>Sweet dried plums meet the velvety warmth of cognac. A hint of caramel and gentle astringency linger in a long dessert-like finish.</p><strong>0.5 L</strong></div></div></dialog></div></div></section>
+<section class="formats-group"><div class="products"><div class="item"><img src="assets/vkus-zhizni/4.png" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Cherry, fig and walnut</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-5" aria-label="Details — Cherry, fig and walnut">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-5" aria-labelledby="flavor-5-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/4.png" alt=""><div><h3 id="flavor-5-title"><strong>«Taste of Life»</strong><br>Cherry, fig and walnut</h3><p>Cherry, fig and walnut unfold in layers. The sweetness of fig softens the tart cherry, while walnut adds depth and a gentle astringency.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/5.png" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Strawberry in chocolate</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-6" aria-label="Details — Strawberry in chocolate">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-6" aria-labelledby="flavor-6-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/5.png" alt=""><div><h3 id="flavor-6-title"><strong>«Taste of Life»</strong><br>Strawberry in chocolate</h3><p>Fresh strawberry contrasts with rich cocoa. The flavour recalls a chocolate dessert with a berry filling, balancing sweetness and freshness.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/6.png" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Lemon and mint</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-7" aria-label="Details — Lemon and mint">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-7" aria-labelledby="flavor-7-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/6.png" alt=""><div><h3 id="flavor-7-title"><strong>«Taste of Life»</strong><br>Lemon and mint</h3><p>Bright citrus acidity meets cool mint. The flavour recalls a sip of ice-cold lemonade or mint gum with lemon.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/7.png" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Northern cloudberry with citrus</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-8" aria-label="Details — Northern cloudberry with citrus">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-8" aria-labelledby="flavor-8-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/7.png" alt=""><div><h3 id="flavor-8-title"><strong>«Taste of Life»</strong><br>Northern cloudberry with citrus</h3><p>Cloudberry brings the tartness of northern berries and citrus adds a bright, juicy contrast. The finish is deep yet light and refreshing.</p><strong>0.5 L</strong></div></div></dialog></div>
+<div class="item"><img src="assets/vkus-zhizni/8.png" loading="lazy" alt="Taste of Life">
+ <strong class="flavor-name">Blackcurrant, lavender and vanilla salt</strong>
+ <button class="more" type="button" aria-haspopup="dialog" aria-controls="flavor-9" aria-label="Details — Blackcurrant, lavender and vanilla salt">Details</button>
+ <span class="volume">0.5 L</span>
+ <dialog id="flavor-9" aria-labelledby="flavor-9-title"><button type="button" class="dismiss" aria-label="Close">×</button><div class="flavor"><img loading="lazy" src="assets/vkus-zhizni/8.png" alt=""><div><h3 id="flavor-9-title"><strong>«Taste of Life»</strong><br>Blackcurrant, lavender and vanilla salt</h3><p>Juicy berries, fresh floral notes and a mineral edge recall a berry liqueur with an unexpected hint of salt.</p><strong>0.5 L</strong></div></div></dialog></div></div></section>
+</section>
+<div class="about-page lower">
+<section class="about-news" aria-labelledby="about-news-title">
+    <h2 id="about-news-title">Company news</h2>
+    <div class="news-grid">
+<article class="news-card"><a class="news-link" href="article-en.html?id=32340"><div class="news-image editorial"><img loading="lazy" decoding="async" src="assets/news/moskovskaya-crystal.webp" alt="" width="990" height="556"></div><div class="news-copy"><time datetime="2026-12-15">15 December 2026</time><h3><strong>«Moskovskaya»</strong> vodka retains the Russian Quality Mark for another three years</h3></div></a></article>
+<article class="news-card"><a class="news-link" href="article-en.html?id=32279"><div class="news-image editorial"><img loading="lazy" decoding="async" src="assets/news/russkaya-close.webp" alt="" width="990" height="556"></div><div class="news-copy"><time datetime="2026-11-02">2 November 2026</time><h3><strong>«Russkaya»</strong> vodka retains the Russian Quality Mark for another three years</h3></div></a></article>
+<article class="news-card"><a class="news-link" href="article-en.html?id=32236"><div class="news-image editorial"><img loading="lazy" decoding="async" src="assets/news/organic-warm-glass.webp" alt="" width="990" height="556"></div><div class="news-copy"><time datetime="2026-10-12">12 October 2026</time><h3><strong>«Stolichnaya Organic»</strong> — the first organic vodka in the <strong>«Stolichnaya»</strong> range</h3></div></a></article>
+    </div>
+  </section>
+</main>
+<footer class="footer"><div class="shell"><div class="footer-top"><a class="logo" aria-label="Cultura — Home" href="index.html?lang=en"><span class="logo-art" aria-hidden="true"></span></a><nav aria-label="Footer navigation"><details class="company-menu"><summary>About</summary><div><a href="about-en.html">Cultura</a><a href="about-en.html#production">Production</a><a href="contacts-en.html">Contacts</a></div></details><a aria-current="page" href="brands-en.html">Brands</a><a href="news-en.html">News</a></nav></div><div class="footer-bottom"><span>© Cultura</span><span>18+</span></div></div><p class="footer-warning" lang="en">Excessive alcohol consumption is harmful to your health.</p></footer>
+<script>
+(() => {
+  const menu=document.querySelector('.menu-toggle'),nav=document.querySelector('#primary');
+  function closeMenu(){menu.setAttribute('aria-expanded','false');nav.classList.remove('open')}
+  menu.addEventListener('click',()=>{const open=menu.getAttribute('aria-expanded')==='true';menu.setAttribute('aria-expanded',String(!open));nav.classList.toggle('open',!open)});
+  nav.addEventListener('click',e=>{if(e.target.closest('a'))closeMenu()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeMenu()});
+})();
+</script>
+<script src="assets/menu.js"></script>
+<script src="assets/flavor.js"></script>
+</body></html>

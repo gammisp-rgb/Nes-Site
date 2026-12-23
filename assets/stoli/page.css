@@ -300,3 +300,21 @@ html:not(.age-pending) .lineup a{animation-duration:var(--stage-time);animation-
 @media(hover:hover) and (prefers-reduced-motion:no-preference){
  .quality-mark:hover{scale:1.08}
 }
+
+/* A single size is already captioned under the main bottle. */
+.slides .picker:has(.sizes > li:only-child){display:none}
+
+.range-title{
+  margin:0;
+  color:var(--brand-purple);
+  font-size:var(--title);
+  line-height:1.15;
+  font-weight:400;
+  text-align:center;
+}
+.range-heading{padding-block:var(--space)}
+#range:has(> .range-title){display:grid;align-content:center;gap:var(--space)}
+@media(max-width:760px){
+  #range:has(> .range-title){gap:32px}
+  .range-heading{padding-block:32px}
+}

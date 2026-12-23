@@ -4,10 +4,9 @@
  scene.querySelectorAll('.bottle').forEach((el,i)=>{
    const link=document.createElement('a');
    link.className='brand-route';link.setAttribute('aria-label',names[i]);
-   const page=i===2?'brands':names[i].toLowerCase();
-   const hash=i===2?'#sibirskaya':'';
-   link.href=page+'.html'+hash;
-   link.dataset.hrefEn=page+'-en.html'+hash;
+   const page=names[i].toLowerCase();
+   link.href=page+'.html';
+   link.dataset.hrefEn=page+'-en.html';
    el.append(link);
  });
  scene.addEventListener('pointermove',e=>{
